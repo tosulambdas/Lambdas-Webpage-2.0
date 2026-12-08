@@ -1,4 +1,7 @@
-{%- comment -%} One class: its details, then its members. Data is in _classes. {%- endcomment -%}
+{%- comment -%}
+  One class: its details, then its members. Data is in _classes.
+  A class with "theme" shows its members with _includes/themes/<theme>.html.
+{%- endcomment -%}
 {%- assign class = include.class -%}
 <h2 class="center" id="{{ class.title | slugify }}">{{ class.title }} "{{ class.nickname }}" | {{ class.semester }}</h2>
 {% if class.educator %}<p class="center"><strong>New Member Educator</strong>: {{ class.educator | smartify }}</p>{% endif %}
@@ -7,5 +10,7 @@
 <p class="center">{% include components/spotify.html id=class.song.spotify %}</p>{% endif %}
 {% if class.motto %}<p class="center"><strong>Class Motto</strong>: <em>“{{ class.motto | smartify }}”</em></p>{% endif %}
 {% assign members = site.members | where: "group", class.group | sort: "number" %}
-{% for member in members %}{% include components/portrait.html member=member %}
-{% endfor %}
+{% if class.theme %}{% capture theme %}themes/{{ class.theme }}.html{% endcapture %}
+{% include {{ theme }} members=members %}
+{% else %}{% for member in members %}{% include components/portrait.html member=member %}
+{% endfor %}{% endif %}

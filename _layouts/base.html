@@ -5,6 +5,7 @@
     styles         extra stylesheets from _styles, e.g. [pages/rush]
     scripts        extra scripts from _scripts, e.g. [pages/rush]
     header         false to hide the site header
+    footer         false to hide the site footer
     scroll_to_top  false to hide the "Return to top" button
 {%- endcomment -%}
 <!DOCTYPE html>
@@ -15,7 +16,7 @@
   {% if layout.header != false %}{% include layout/header.html %}{% endif %}
   {% if layout.scroll_to_top != false %}{% include components/scroll-to-top.html %}{% endif %}
   {{ content }}
-  {% include layout/footer.html %}
+  {% if layout.footer != false %}{% include layout/footer.html %}{% endif %}
 </body>
 
 </html>

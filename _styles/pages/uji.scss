@@ -1,7 +1,12 @@
 ---
 ---
 
-// Uji family tree (see ujis/uji.js)
+// Uji family tree (see _scripts/pages/uji.js)
+
+// fill the screen below the header, allowing for phone address bars
+.uji-layout {
+  min-height: 100dvh;
+}
 
 .uji {
   flex: 1;

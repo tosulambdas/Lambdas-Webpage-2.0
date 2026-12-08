@@ -1,5 +1,5 @@
 ---
-title: SP25 Iota Class Reveal
+title: SP26 Iota Class Reveal
 layout: reveal
 group: iota
 order: 9

@@ -11,9 +11,9 @@
   document.documentElement.dataset.dark = loadDark();
 
   const onLoad = () => {
-    // update toggle button to match loaded mode
-    document.querySelector(".dark-toggle").checked =
-      document.documentElement.dataset.dark === "true";
+    // update toggle button, if the page has one, to match loaded mode
+    const toggle = document.querySelector(".dark-toggle");
+    if (toggle) toggle.checked = document.documentElement.dataset.dark === "true";
   };
 
   // after page loads

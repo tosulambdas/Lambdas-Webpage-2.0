@@ -1,0 +1,29 @@
+{%- comment -%}
+  Jujutsu Kaisen theme, made for the Kaisen Kappas: members on talisman cards,
+  with manga panels of Sukuna and Gojo on either side. Styles are in _styles/themes/jjk.scss.
+  Either picture is left out if its file in images/themes/ is missing.
+{%- endcomment -%}
+{%- assign sukuna = site.static_files | where: "path", "/images/themes/sukuna.webp" | first -%}
+{%- assign gojo = site.static_files | where: "path", "/images/themes/gojo.webp" | first -%}
+{%- assign digits = "〇,一,二,三,四,五,六,七,八,九" | split: "," -%}
+<div class="jjk">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reggae+One&amp;family=Yuji+Boku&amp;display=swap">
+<link rel="stylesheet" href="{{ '/_styles/themes/jjk.css' | relative_url }}">
+{% if sukuna %}<img class="jjk-side jjk-left" src="{{ sukuna.path | relative_url }}" alt="Ryomen Sukuna" width="870" height="1145" loading="lazy">{% endif %}
+<div class="jjk-grid">
+{% for member in include.members %}
+{%- assign tens = member.number | divided_by: 10 -%}
+{%- assign ones = member.number | modulo: 10 -%}
+{%- assign role = site.data.types[member.role] -%}
+<a class="jjk-card" href="{{ member.url | relative_url }}">
+<span class="jjk-grade" lang="ja" aria-hidden="true">特級</span>
+<img src="{{ member.image | relative_url }}" alt="" loading="lazy" {% include components/fallback.html %}>
+<span class="jjk-nick">{{ member.description }}</span>
+<span class="jjk-name">{{ member.fn }}{% if member.mn %} {{ member.mn }}{% endif %} {{ member.ln }}</span>
+<span class="jjk-number">{% include components/icon.html icon=role.icon %} #{{ member.number }}</span>
+<span class="jjk-seal" lang="ja" aria-hidden="true">{{ digits[tens] }}十{% if ones > 0 %}{{ digits[ones] }}{% endif %}</span>
+</a>
+{% endfor %}
+</div>
+{% if gojo %}<img class="jjk-side jjk-right" src="{{ gojo.path | relative_url }}" alt="Satoru Gojo" width="870" height="1145" loading="lazy">{% endif %}
+</div>

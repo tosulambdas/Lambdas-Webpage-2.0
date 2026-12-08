@@ -1,5 +1,5 @@
 ---
-title: SP24 Eta Class Reveal
+title: SP25 Eta Class Reveal
 layout: reveal
 group: eta
 order: 7

@@ -5,6 +5,7 @@ semester: FA26
 group: kappa
 order: 10
 photo: images/media/kappas.webp
+theme: jjk
 educator: Jerry "JOΛT" Meng
 assistant_educator: Jordan "ISΛGI" Kim
 song:

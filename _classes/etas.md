@@ -1,7 +1,7 @@
 ---
 title: Eta Class
 nickname: Eternal Etas
-semester: SP24
+semester: SP25
 group: eta
 order: 7
 photo: images/media/etas.webp

@@ -1,7 +1,7 @@
 ---
 title: Iota Class
 nickname: Immortal Iotas
-semester: SP25
+semester: SP26
 group: iota
 order: 9
 photo: images/media/iotas.webp

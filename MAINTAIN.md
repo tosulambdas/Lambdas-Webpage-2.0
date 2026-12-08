@@ -84,6 +84,7 @@ When someone graduates, change their `role` to `alumni`.
    - `order`: one more than the class before.
    - `spotify`: the part of the song's link after `track/` and before any `?`.
    - Leave out `assistant_educator`, `song` or `motto` if there isn't one.
+   - `theme` is optional, and only the Kappas have one. It replaces the round member photos with a special design from `_includes/themes/` and `_styles/themes/`.
 
 2. Put the class photo at the path in `photo`.
 

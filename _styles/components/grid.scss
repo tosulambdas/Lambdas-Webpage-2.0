@@ -80,3 +80,19 @@ $one: 500px;
     border-radius: 8px;
   }
 }
+
+/* on small screens, keep photos square and wrap any past the second */
+@media (max-width: $two) {
+  .grid-two {
+    flex-wrap: wrap;
+  }
+
+  .grid-two[data-style="square"] > * {
+    width: calc(50% - 10px);
+    aspect-ratio: auto;
+  }
+
+  .grid-two[data-style="square"] img {
+    flex-shrink: 0;
+  }
+}
