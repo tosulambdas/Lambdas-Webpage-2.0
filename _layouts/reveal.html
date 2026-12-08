@@ -1,0 +1,45 @@
+---
+layout: default
+---
+{%- comment -%}
+  A class reveal page. Front matter:
+    group            which class, e.g. theta
+    video            YouTube video id
+    new_members      leave out to list the class from _members automatically
+    educators        people to thank
+    probate_masters  people to thank
+  See components/person.html for how to list people.
+{%- endcomment -%}
+{% assign class = site.classes | where: "group", page.group | first %}
+
+{% if page.video %}{% include components/youtube.html id=page.video %}{% endif %}
+
+<h1 class="center" id="congratulations">Congratulations to the {{ class.nickname }}!</h1>
+<div class="grid" data-style="square">
+  {% if page.new_members %}
+    {% for person in page.new_members %}
+      {% include components/person.html person=person %}
+    {% endfor %}
+  {% else %}
+    {% assign members = site.members | where: "group", page.group | sort: "number" %}
+    {% for member in members %}
+      {% assign big = site.members | where: "number", member.father | first %}
+      {% capture photo %}images/media/{{ page.group }}/{{ member.number }}.webp{% endcapture %}
+      {% assign photo = photo | file_exists | default: member.image %}
+      {% capture caption %}#{{ member.number }} {{ member.fn }} '{{ member.description }}' {{ member.ln }}{% if big %} <br> Big Bro: {{ big.fn }} '{{ big.description }}' {{ big.ln }}{% endif %}{% endcapture %}
+      {% include components/figure.html image=photo caption=caption %}
+    {% endfor %}
+  {% endif %}
+</div>
+
+{% if page.educators %}
+  <h1 class="center" id="educators">Thank you to their educators!</h1>
+  {% include components/people.html people=page.educators %}
+{% endif %}
+
+{% if page.probate_masters %}
+  <h1 class="center" id="probate-masters">Special thanks to their probate master{% if page.probate_masters.size > 1 %}s{% endif %}!</h1>
+  {% include components/people.html people=page.probate_masters %}
+{% endif %}
+
+{{ content }}

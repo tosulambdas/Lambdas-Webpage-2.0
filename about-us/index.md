@@ -18,23 +18,23 @@ Learn more about it <a href="https://lambdaphiepsilon.com/about/">here</a>
 Mr. Hunter Chang | Mr. Randy Fujimoto | Mr. John Hanvey | Mr. Craig Ishigo | Mr. Jeff Kaku | Mr. Bobby Kawai | Mr. Dean Kumagawa | Mr. Jim Lee | Mr. Bruce Mau | Mr. Ted Mihara | Mr. Neil Miyazaki | Mr. Darryl L. Mu | Mr. Kelvin Sakai | Mr. Kevin Shida | Mr. Albert Sun | Mr. Weyton Tam | Mr. Jamie Watanabe | Mr. Bennett Wong | Mr. Fred Wong
 
 {%
-  include figure.html
+  include components/figure.html
   image="images/about-us/FoundingFathers.jpeg"
 %}
 
 {:.center}
-{% include section.html %}
+{% include components/section.html %}
 # Our Chapter History - The Twelve Tenshi and Beyond
 {:.center}
 Lambda Phi Epsilon at THE Ohio State University was established on April 02, 2020 with the mission to change the community for the better. Led by principal founder Kenny Vo, a dedicated group of 12 men began their journey to bring Asian Awareness to campus. Ever since, Lambda Phi Epsilon has worked to grow and root Asian Heritage in the Columbus area.
 
 {:.center}
 {%
-  include figure.html
+  include components/figure.html
   image="images/about-us/Charters.jpg"
 %}
 
-{% include section.html %}
+{% include components/section.html %}
 {:.center}
 ## Mission
 {:.center}
@@ -44,7 +44,7 @@ To guide men on a lifelong discovery of authenticity and personal growth.
 {:.center}
 A world where Lambda men live authentic, fulfilling lives and contribute through the pursuit of their noble purpose.
 {:.center}
-{% include section.html %}
+{% include components/section.html %}
 {:.center}
 ## Core Values
 {:.center}
@@ -58,14 +58,14 @@ A world where Lambda men live authentic, fulfilling lives and contribute through
 {:.center}
 **Authenticity**: Demonstration of one's true self to the world, despite external expectations.
 {:.center}
-{% include section.html %}
+{% include components/section.html %}
 {:.center}
 
 {:.center}
 # Philanthropy
 
 {%
-  include figure.html
+  include components/figure.html
   image="images/about-us/nmdp.jpeg"
   caption="Lambda Phi Epsilon works with the National Marrow Donor Program (NMDP) to help save the lives of patients requiring bone marrow transplants. Individuals who suffer from illnesses that may require bone marrow transplants depend on donors with similar ethnic backgrounds to find compatible bone marrow matches. Thus, we aim to register as many committed donors to the cause through Columbus’ local Be The Match campaigns to increase the chances for patients to find a donor that could save their life with a transplant."
 %}

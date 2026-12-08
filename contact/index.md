@@ -1,12 +1,12 @@
 ---
 title: Contact
 nav:
-  order: 8
+  order: 6
   tooltip: Contact Us
 layout: contact
 ---
 
-# {% include icon.html icon="fa-regular fa-envelope" %}Contact - General
+# {% include components/icon.html icon="fa-regular fa-envelope" %}Contact - General
 
 For general inquiries and questions, please contact us at the following e-mail address.
 
@@ -17,9 +17,9 @@ For general inquiries and questions, please contact us at the following e-mail a
   link="tosulambdas@gmail.com"
 %}
 
-{% include section.html %}
+{% include components/section.html %}
 
-# {% include icon.html icon="fa-regular fa-envelope" %}Contact the President
+# {% include components/icon.html icon="fa-regular fa-envelope" %}Contact the President
 
 To contact the president of our chapter, please use one of the following forms of communication
 
@@ -30,7 +30,7 @@ To contact the president of our chapter, please use one of the following forms o
   link="tamayo.30@osu.edu"
 %}
 
-{% include section.html %}
+{% include components/section.html %}
 
 For rush information, please visit our media page or our instagram.
 

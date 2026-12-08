@@ -1,0 +1,14 @@
+<!-- tooltips -->
+<script src="https://unpkg.com/@popperjs/core@2" defer></script>
+<script src="https://unpkg.com/tippy.js@6" defer></script>
+
+<!-- whole site: everything in _scripts/site -->
+{% assign scripts = site.static_files | where_exp: "file", "file.path contains '/_scripts/site/'" %}
+{% for script in scripts %}
+  <script src="{{ script.path | relative_url }}"></script>
+{% endfor %}
+
+<!-- this page's layout -->
+{% for script in layout.scripts %}
+  <script src="{{ script | prepend: '/_scripts/' | append: '.js' | relative_url }}" defer></script>
+{% endfor %}

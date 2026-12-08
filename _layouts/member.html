@@ -1,59 +1,32 @@
 ---
-layout: none
+layout: base
+body_class: site-shell member-page-layout
+scroll_to_top: false
 ---
+{% assign class = site.classes | where: "group", page.group | first %}
 
-<!DOCTYPE html>
-<html lang="en" data-dark="false">
-  {% include layout/head.html %}
+<main class="member-page-main site-main-fill">
+  <div class="member-page-content page-content-shell">
+    <div class="float">
+      <div>{% include components/portrait.html member=page %}</div>
 
-  <body class="site-shell member-page-layout">
-    {% include layout/header.html %}
-
-    <main class="member-page-main site-main-fill">
-      <div class="member-page-content page-content-shell">
-        {% capture floatcontent %}
-
-        <div>
-          {% include components/portrait.html lookup=page.slug %}
-          {% include components/personal-media.html lookup=page.slug %}
-        </div>
-
-        <div>
-          {% for link in page.links %}
-            {% if link[1] %}
-              {% assign key = link[0] %}
-              {% assign value = link[1] %}
-              {% include components/button.html type=key link=value style="bare" %}<br>
-            {% endif %}
-          {% endfor %}
-        </div>
-
-        {% endcapture %}
-
-        {% include components/float.html content=floatcontent %}
-
-        <div class="member-page-body">
-          {{ content }}
-        </div>
-
-        {% assign aliases = page.aliases
-          | default: page.name
-          | default: page.title
-          | join: ","
-          | split: ","
-          | array_filter
-        %}
-
-        {% capture search -%}
-          research/?search={% for alias in aliases %}"{{ alias }}" {% endfor %}
-        {%- endcapture %}
-
-        {% capture search -%}
-          blog/?search={{ page.name }}
-        {%- endcapture %}
+      <div>
+        {% for link in page.links %}
+          {% if link[1] %}
+            {% assign type = link[0] %}
+            {% assign value = link[1] %}
+            {% include components/button.html type=type link=value style="bare" %}<br>
+          {% endif %}
+        {% endfor %}
       </div>
-    </main>
+    </div>
 
-    {% include layout/footer.html %}
-  </body>
-</html>
+    <div class="member-page-body">
+      <h1 id="{{ page.slug }}">{{ page.fn }} {{ page.ln }} | {{ page.role }}</h1>
+      <h2 id="class"><a href="{{ class.url | relative_url }}">{{ class.title }}</a></h2>
+      <p>Ethnicity: {{ page.ethnicity }}</p>
+      <p>Major: {{ page.major | join: ", " | escape }}</p>
+      {{ content }}
+    </div>
+  </div>
+</main>

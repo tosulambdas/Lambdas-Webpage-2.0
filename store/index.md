@@ -2,14 +2,14 @@
 title: Webstore
 layout: store
 nav:
-  order: 8
+  order: 7
   tooltip: Interested in buying some Lambda Merch?
 ---
 
 {% capture store_content %}
   
-{% include products.html %}
+{% include store/products.html %}
 {% endcapture %}
 
-{% include store-content.html content=store_content %}
+{% include store/store-content.html content=store_content %}
 

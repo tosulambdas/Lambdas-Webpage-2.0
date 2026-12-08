@@ -1,42 +1,25 @@
-{% assign member = site.members 
-  | where_exp: "member", "member.slug == include.lookup"
-  | first
-  | default: include
-%}
-
+{%- comment -%} A member's photo, name and nickname, linked to their page. {%- endcomment -%}
+{%- assign person = include.member -%}
+{%- assign role = site.data.types[person.role] -%}
 <div class="portrait-wrapper">
   <a
-    {% if page.slug != member.slug %}
-      href="{{ member.url | relative_url }}"
-    {% endif %}
+    {% if page.url != person.url %}href="{{ person.url | relative_url }}"{% endif %}
     class="portrait"
-    data-style="{{ include.style }}"
-    aria-label="{{ member.fn }} {{ member.ln | default: "member link" }}"
+    aria-label="{{ person.fn }} {{ person.ln }}"
   >
     <img
-      src="{{ member.image | relative_url }}"
+      src="{{ person.image | relative_url }}"
       class="portrait-image"
-      alt="portrait of {{ member.fn }} {{ member.ln }}"
+      alt="portrait of {{ person.fn }} {{ person.ln }}"
       loading="lazy"
-      {% include fallback.html %}
+      {% include components/fallback.html %}
     >
-
-    {% if member.fn or member.ln or member.role or member.description %}
-      <span class="portrait-text">
-        {% if member.fn or member.ln %}
-          <span class="portrait-name">
-            {{ member.fn }}{% if member.mn %} {{ member.mn }}{% endif %} {{ member.ln }}
-          </span>
-        {% endif %}
-
-        {% if member.role or member.description %}
-          <span class="portrait-role">
-            {% assign type = site.data.types[member.role] %}
-            {% include icon.html icon=type.icon %}
-            <span>#{{ member.number }} {{ member.description | default: type.description }}</span>
-          </span>
-        {% endif %}
+    <span class="portrait-text">
+      <span class="portrait-name">{{ person.fn }}{% if person.mn %} {{ person.mn }}{% endif %} {{ person.ln }}</span>
+      <span class="portrait-role">
+        {% include components/icon.html icon=role.icon %}
+        <span>#{{ person.number }} {{ person.description | default: role.description }}</span>
       </span>
-    {% endif %}
+    </span>
   </a>
 </div>

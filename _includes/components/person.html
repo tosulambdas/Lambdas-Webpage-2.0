@@ -1,0 +1,19 @@
+{%- comment -%}
+  A captioned photo of one person. "person" is either of:
+    - member: 40                      a member number; photo and caption are automatic
+    - image: ...  caption: ...        anyone else
+  Both can be mixed, e.g. a member number with a different image.
+{%- endcomment -%}
+{%- assign member = nil -%}
+{%- if include.person.member -%}
+  {%- assign member = site.members | where: "number", include.person.member | first -%}
+{%- endif -%}
+{%- capture caption -%}
+  {%- if include.person.caption -%}
+    {{ include.person.caption }}
+  {%- else -%}
+    #{{ member.number }} {{ member.fn }} '{{ member.description }}' {{ member.ln }}
+  {%- endif -%}
+{%- endcapture -%}
+{%- assign image = include.person.image | default: member.image -%}
+{% include components/figure.html image=image caption=caption width=include.size height=include.size %}

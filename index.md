@@ -5,101 +5,9 @@ layout: home
 
 Lambda Phi Epsilon is an Asian Interest, but not Asian-exclusive social fraternity dedicated to fostering leadership, academic excellence, and a strong sense of community among its members. With a rich history and commitment to multiculturalism, Lambda Phi Epsilon empowers individuals to thrive in a supportive brotherhood that values personal growth, cultural awareness, and lifelong connections.
 
-{% assign members = site.members | default: empty %}
-{% assign actives = site.members | where: "role", "undergrad" %}
+{% include components/counters.html backgrounds=16 %}
 
-<style>
-    #counter-container {
-        display: flex;
-        justify-content: space-around;
-        margin: 20px;
-    }
-
-    .counter {
-        text-align: center;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        margin: 10px; /* Add margin for spacing between counters */
-    }
-
-    .counter p {
-        font-size: 2em; /* Adjust the font size as needed */
-        margin: 5px 0;
-    }
-
-    @media (max-width: 786px) {
-        #counter-container {
-            flex-direction: column; /* Change to a column layout for screens less than 786px */
-        }
-
-        .counter {
-            width: 100%; /* Make each counter take full width */
-        }
-    }
-</style>
-<body>
-<div id="counter-container">
-    <div class="counter">
-        <p id="active-members-counter" style="font-size: 2.5em;">0</p>
-        <p>Active Members</p>
-    </div>
-    <div class="counter">
-        <p id="alumni-counter" style="font-size: 2.5em;">0</p>
-        <p>Alumni</p>
-    </div>
-        <div class="counter">
-        <p id="ethnicities" style="font-size: 2.5em;">0</p>
-        <p>Unique Backgrounds</p>
-    </div>
-</div>
-
-<script>
-    var activeMemberNumber = {{ actives | size }};
-    var totalMemberNumber = {{ members | size }};
-    let activeMembersCounter = 0;
-    let alumniCounter = 0;
-    let ethnicityCounter = 0;
-    let activeMembersInterval;
-    let alumniInterval;
-    let ethnicityInterval
-
-    function updateActiveMembersCounter() {
-        document.getElementById('active-members-counter').innerText = activeMembersCounter;
-        if (activeMembersCounter < activeMemberNumber) {
-            activeMembersCounter++;
-        }
-    }
-
-    function updateAlumniCounter() {
-        document.getElementById('alumni-counter').innerText = alumniCounter;
-        if (alumniCounter < totalMemberNumber - activeMemberNumber) {
-            alumniCounter++;
-        }
-    }
-    function updateEthnicityCounter() {
-    document.getElementById('ethnicities').innerText = ethnicityCounter;
-    if (ethnicityCounter < 16) {
-        ethnicityCounter++;
-      }
-    }
-
-    function startCounters() {
-        activeMembersInterval = setInterval(updateActiveMembersCounter, 175); // Update every 175 milliseconds
-        alumniInterval = setInterval(updateAlumniCounter, 175); // Update every 175 milliseconds
-        ethnicityInterval = setInterval(updateEthnicityCounter, 175); // Update every 175 milliseconds
-    }
-
-    function stopCounters() {
-        clearInterval(activeMembersInterval);
-        clearInterval(alumniInterval);
-        clearInterval(ethnicityInterval)
-    }
-    startCounters();
-</script>
-
-{% include section.html section=section %}
-
+{% include components/section.html %}
 
 <h1 style="color: var(--text); text-align: center;">Learn More!</h1>
 
@@ -111,14 +19,13 @@ At Lambda Phi Epsilon International Fraternity Inc., our bonds of eternal brothe
   include components/button.html
   link="brothers"
   text="Meet the Brothers"
-  flip=false
   style="bare"
 %}
 
 {% endcapture %}
 
 {%
-  include feature.html
+  include components/feature.html
   image="images/homepage_gallery/brothers.webp"
   link="brothers"
   title="Brothers"
@@ -140,12 +47,11 @@ What happens day to day with the lambdas? Our media team works nonstop to provid
 {% endcapture %}
 
 {%
-  include feature.html
+  include components/feature.html
   image="images/homepage_gallery/media.webp"
   link="media"
   title="Media"
   flip=true
-  style="bare"
   text=text
 %}
 
@@ -157,14 +63,13 @@ See how our brotherhood is connected through generations on our Uji, where legac
   include components/button.html
   link="ujis"
   text="View our Ujis!!"
-  flip=false
   style="bare"
 %}
 
 {% endcapture %}
 
 {%
-  include feature.html
+  include components/feature.html
   image="images/homepage_gallery/blog.webp"
   link="ujis"
   title="Our Ujis"

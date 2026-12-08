@@ -1,39 +1,28 @@
 ---
-layout: none
+layout: base
+body_class: site-shell uji-layout
+styles: [pages/uji]
+scripts: [pages/uji]
+scroll_to_top: false
 ---
+<main id="uji" class="uji" data-src="{{ '/ujis/data.json' | relative_url }}" data-root-image="{{ '/images/bros/thumbs/root.webp' | relative_url }}">
+  <div class="uji-view" aria-label="Family tree"></div>
 
-<!DOCTYPE html>
-<html lang="en" data-dark="false">
-{% include layout/head.html %}
-
-<body class="site-shell uji-layout">
-  {% include layout/header.html %}
-
-  <main id="uji" class="uji" data-src="{{ '/ujis/data.json' | relative_url }}" data-root-image="{{ '/images/bros/thumbs/root.webp' | relative_url }}">
-    <div class="uji-view" aria-label="Family tree"></div>
-
-    <div class="uji-bar">
-      <div class="uji-search">
-        <input type="text" placeholder="Find a brother" aria-label="Find a brother by name, nickname or number" autocomplete="off">
-        <div class="uji-results" hidden></div>
-      </div>
-      <select aria-label="Show one family">
-        <option value="0">All families</option>
-      </select>
+  <div class="uji-bar">
+    <div class="uji-search">
+      <input type="text" placeholder="Find a brother" aria-label="Find a brother by name, nickname or number" autocomplete="off">
+      <div class="uji-results" hidden></div>
     </div>
+    <select aria-label="Show one family">
+      <option value="0">All families</option>
+    </select>
+  </div>
 
-    <div class="uji-zoom">
-      <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
-      <button type="button" data-zoom="out" aria-label="Zoom out">&minus;</button>
-      <button type="button" data-zoom="fit">Fit</button>
-    </div>
+  <div class="uji-zoom">
+    <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+    <button type="button" data-zoom="out" aria-label="Zoom out">&minus;</button>
+    <button type="button" data-zoom="fit">Fit</button>
+  </div>
 
-    <aside class="uji-panel" aria-live="polite" hidden></aside>
-  </main>
-
-  <script src="{{ '/ujis/uji.js' | relative_url }}" defer></script>
-
-  {% include layout/footer.html %}
-</body>
-
-</html>
+  <aside class="uji-panel" aria-live="polite" hidden></aside>
+</main>

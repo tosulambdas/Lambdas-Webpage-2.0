@@ -1,0 +1,11 @@
+{%- comment -%} One class: its details, then its members. Data is in _classes. {%- endcomment -%}
+{%- assign class = include.class -%}
+<h2 class="center" id="{{ class.title | slugify }}">{{ class.title }} "{{ class.nickname }}" | {{ class.semester }}</h2>
+{% if class.educator %}<p class="center"><strong>New Member Educator</strong>: {{ class.educator | smartify }}</p>{% endif %}
+{% if class.assistant_educator %}<p class="center"><strong>Assistant New Member Educator</strong>: {{ class.assistant_educator | smartify }}</p>{% endif %}
+{% if class.song %}<p class="center"><strong>Class Song</strong>: <em>{{ class.song.title | escape }}</em> by {{ class.song.artist | escape }}</p>
+<p class="center">{% include components/spotify.html id=class.song.spotify %}</p>{% endif %}
+{% if class.motto %}<p class="center"><strong>Class Motto</strong>: <em>“{{ class.motto | smartify }}”</em></p>{% endif %}
+{% assign members = site.members | where: "group", class.group | sort: "number" %}
+{% for member in members %}{% include components/portrait.html member=member %}
+{% endfor %}

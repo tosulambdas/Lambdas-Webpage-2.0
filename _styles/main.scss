@@ -1,53 +1,51 @@
 ---
 ---
 
-@import "-theme";
+// The whole site's stylesheet. Styles for a single page go in pages/ instead.
+
+// colors, fonts and sizes
+@import "base/theme";
+
+// plain HTML elements
 @import "base/all";
 @import "base/body";
 @import "base/bold";
-@import "util";
-@import "font";
-@import "page";
-@import "background";
-@import "anchor";
-@import "link";
-@import "paragraph";
-@import "heading";
-@import "quote";
-@import "rule";
-@import "code";
-@import "highlight";
-@import "table";
-@import "image";
-@import "figure";
-@import "icon";
-@import "tooltip";
-@import "tags";
-@import "search-box";
-@import "search-info";
-@import "form";
-@import "textbox";
-@import "checkbox";
-@import "dropdown";
-@import "alert";
-@import "section";
-@import "grid";
-@import "cols";
-@import "feature";
-@import "citation";
-@import "post-excerpt";
-@import "post-info";
-@import "post-nav";
-@import "eboard";
-@import "uji";
-@import "dark-toggle";
+@import "base/util";
+@import "base/background";
+@import "base/anchor";
+@import "base/link";
+@import "base/paragraph";
+@import "base/heading";
+@import "base/quote";
+@import "base/rule";
+@import "base/code";
+@import "base/highlight";
+@import "base/table";
+@import "base/image";
+@import "base/form";
+@import "base/textbox";
+@import "base/checkbox";
+
+// reusable pieces, one per file in _includes/components
+@import "components/figure";
+@import "components/icon";
+@import "components/tooltip";
+@import "components/section";
+@import "components/grid";
+@import "components/feature";
+@import "components/eboard";
+@import "components/banner";
+@import "components/dark-toggle";
+
+// header, footer and page structure
 @import "layout/header";
 @import "layout/footer";
+
 @import "components/button";
 @import "components/card";
 @import "components/list";
 @import "components/float";
 @import "components/portrait";
 @import "components/scroll-to-top";
-@import "instagram-dark";
+
 @import "layout/page-shell";

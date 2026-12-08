@@ -1,0 +1,13 @@
+<!-- code highlighting -->
+<link
+  href="https://cdn.jsdelivr.net/gh/StylishThemes/Syntax-Themes/pygments/css-github/pygments-tomorrow-night-eighties.css"
+  rel="stylesheet"
+>
+
+<!-- whole site -->
+<link href="{{ '/_styles/main.css' | relative_url }}" rel="stylesheet">
+
+<!-- this page's layout -->
+{% for style in layout.styles %}
+  <link href="{{ style | prepend: '/_styles/' | append: '.css' | relative_url }}" rel="stylesheet">
+{% endfor %}

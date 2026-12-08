@@ -1,0 +1,17 @@
+{%- comment -%} The numbers on the home page that count up. {%- endcomment -%}
+{%- assign actives = site.members | where: "role", "undergrad" | size -%}
+{%- assign others = site.members | size | minus: actives -%}
+<div id="counter-container">
+  <div class="counter">
+    <p class="counter-number" data-count="{{ actives }}">0</p>
+    <p>Active Members</p>
+  </div>
+  <div class="counter">
+    <p class="counter-number" data-count="{{ others }}">0</p>
+    <p>Alumni</p>
+  </div>
+  <div class="counter">
+    <p class="counter-number" data-count="{{ include.backgrounds }}">0</p>
+    <p>Unique Backgrounds</p>
+  </div>
+</div>

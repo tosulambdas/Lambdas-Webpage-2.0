@@ -11,12 +11,6 @@ links:
   instagram: osu.lambdas
   youtube: '@OSULambdas'
 
-sass:
-  style: compressed
-  sourcemap: never
-  load_paths:
-    - _styles
-
 livereload: true
 livereload_min_delay: 0
 
@@ -34,19 +28,20 @@ defaults:
       type: "members"
     values:
       layout: member
-  # markdown files in /_posts
+  # markdown files in /_classes
   - scope:
-      type: "posts"
+      type: "classes"
     values:
-      layout: post
+      layout: class
 
 collections:
   # generate page for each member
   members:
     output: true
-  # generate page for each post
-  posts:
+  # generate page for each class, e.g. /brothers/kappas/
+  classes:
     output: true
+    permalink: /brothers/:name/
 
 # jekyll plugins
 plugins:
@@ -75,6 +70,8 @@ include:
 # force jekyll to exclude certain files/folders
 exclude:
   - README.md
+  - MAINTAIN.md
+  - docker-compose.yml
   - LICENSE.md
   - CITATION.cff
   - node_modules

@@ -1,18 +1,10 @@
-<!DOCTYPE html>
-<html lang="en" data-dark="false">
-  {% include layout/head.html %}
-  <body class="site-shell contact-layout">
-
-    {% include layout/header.html %}
-    {% include components/scroll-to-top.html %}
-
-    <div class="contact-page-content site-main-fill">
-      <main>
-        {% include content.html content=content %}
-      </main>
-      {% include components/philanthropy-banner.html %}
-    </div>
-
-    {% include layout/footer.html %}
-  </body>
-</html>
+---
+layout: base
+body_class: site-shell contact-layout
+---
+<div class="contact-page-content site-main-fill">
+  <main>
+    {% include layout/content.html content=content %}
+  </main>
+  {% include components/banner.html %}
+</div>

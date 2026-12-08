@@ -1,0 +1,21 @@
+{%- comment -%}
+  The shell around every page. Other layouts build on it, and can set these in
+  their front matter:
+    body_class     classes for <body>
+    styles         extra stylesheets from _styles, e.g. [pages/rush]
+    scripts        extra scripts from _scripts, e.g. [pages/rush]
+    header         false to hide the site header
+    scroll_to_top  false to hide the "Return to top" button
+{%- endcomment -%}
+<!DOCTYPE html>
+<html lang="en" data-dark="false">
+{% include layout/head.html %}
+
+<body{% if layout.body_class %} class="{{ layout.body_class }}"{% endif %}>
+  {% if layout.header != false %}{% include layout/header.html %}{% endif %}
+  {% if layout.scroll_to_top != false %}{% include components/scroll-to-top.html %}{% endif %}
+  {{ content }}
+  {% include layout/footer.html %}
+</body>
+
+</html>

@@ -1,14 +1,6 @@
-<!DOCTYPE html>
-<html lang="en" data-dark="false">
-{% include layout/head.html %}
-
-<body>
-  {% include layout/header.html %}
-  {% include components/scroll-to-top.html %}
-  <main>
-    {% include content.html content=content %}
-  </main>
-  {% include layout/footer.html %}
-</body>
-
-</html>
+---
+layout: base
+---
+<main{% if layout.main_class %} class="{{ layout.main_class }}"{% endif %}>
+  {% include layout/content.html content=content %}
+</main>

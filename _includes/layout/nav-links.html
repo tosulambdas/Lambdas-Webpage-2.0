@@ -1,0 +1,10 @@
+{%- comment -%}
+  Links to every page with "nav" in its front matter, in nav.order.
+  A negative order keeps a page out of the menu.
+{%- endcomment -%}
+{% assign links = site.pages | where_exp: "item", "item.nav" | sort: "nav.order" %}
+{% for link in links %}
+  {% if link.nav.order >= 0 %}
+    <a href="{{ link.dir | relative_url }}" {% if include.class %}class="{{ include.class }}"{% else %}data-tooltip="{{ link.nav.tooltip }}"{% endif %}>{{ link.title }}</a>
+  {% endif %}
+{% endfor %}

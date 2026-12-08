@@ -18,7 +18,7 @@ permalink: /ujis/data.json
     "father": {{ member.father | default: 0 }},
     "name": {{ member.fn | append: " " | append: member.ln | strip | jsonify }},
     "label": {{ member.description | default: member.fn | jsonify }},
-    "class": {{ member.group | replace: "gamgam", "gamma" | replace: "iotas", "iota" | capitalize | jsonify }},
+    "class": {{ member.group | capitalize | jsonify }},
     "image": {{ photo | jsonify }},
     "url": {{ member.url | relative_url | jsonify }}
   }{% unless forloop.last %},{% endunless %}

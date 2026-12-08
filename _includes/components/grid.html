@@ -1,0 +1,4 @@
+{%- comment -%} A grid of figures. columns="two" for a centred row of two. {%- endcomment -%}
+<div class="grid{% if include.columns == "two" %} grid-two{% endif %}" data-style="{{ include.style }}">
+  {{ include.content | markdownify }}
+</div>

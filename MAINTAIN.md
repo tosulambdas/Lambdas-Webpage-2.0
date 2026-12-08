@@ -1,173 +1,163 @@
-# Maintenance Doc
+# Maintaining the site
 
-This file is documentation for maintaing the website, this should be done when an error is spotted, a new class is revealed and when the eboard is installed
+Most updates mean editing one small file. You shouldn't need to touch any code.
 
-# Table of Content
-- ## Adding a New Member
-- ## Adding a New Class
-- ## Updating Eboard
+| I want to... | Edit |
+| --- | --- |
+| [Add or change a member](#add-a-member) | `_members/` |
+| [Add a class](#add-a-class) | `_classes/` |
+| [Add a class reveal](#add-a-class-reveal) | `media/pages/` |
+| [Update the eboard](#update-the-eboard) | `_data/eboard.yaml` |
+| Change the rush questions | `_data/faq.yaml` |
+| Add home page carousel photos | `images/carousel/`, named with the next number, e.g. `31.webp` |
+| Change the site name, email or social links | `_config.yaml` (restart the site afterwards) |
+| Change colors or fonts | `_styles/base/theme.scss` |
+| [Change how something looks](#where-the-code-is) | `_includes/`, `_layouts/`, `_styles/` |
 
-## Adding a New Member
+To preview, start the site (see `README.md`) and open http://localhost:4000.
 
-This site stores individual member pages in the `_members/` collection. Each member page is a Markdown file whose front matter defines the member's profile data and whose body contains the page content.
+## Add a member
 
-### 1. Pick a filename and member number
+1. Create `_members/<number><first initial><last name>.md`, e.g. `_members/99jdoe.md`:
 
-- The file belongs in `_members/`.
-- Use a filename like `99lastname.md` or `33jchoi.md`.
-- The `number:` field must be the member's chapter number.
-- Keep filenames lowercase, no spaces, and use the member number plus a short slug.
+   ```yaml
+   ---
+   number: 99
+   fn: John
+   ln: Doe
+   mn:
+   image: images/bros/99jdoe.webp
+   group: kappa
+   role: undergrad
+   description: NICKNAME
+   ethnicity: Filipino
+   major:
+   - Computer Science
+   father: 42
+   links:
+     instagram: johndoe
+     twitter:
+     linkedin: john-doe
+   ---
+   ```
 
-### 2. Create the new member file
+   - `group`: their class in lowercase, matching `group` in that class's `_classes/` file.
+   - `role`: `undergrad`, `alumni` or `inactive`.
+   - `father`: their big's number, or `0` if they have none.
+   - `links`: usernames only, not full links.
+   - Anything written below the last `---` shows on their page, like a bio.
 
-Make a new file in `_members/` with YAML front matter. Example:
+2. Put their photo at the path in `image`.
 
-```md
+3. With the Docker site running, make the small photo for the Uji tree:
+
+   ```bash
+   docker compose exec site sh _tools/uji-thumbs.sh
+   ```
+
+Their page, their class and the Uji tree all update on their own.
+
+When someone graduates, change their `role` to `alumni`.
+
+## Add a class
+
+1. Create `_classes/<class>s.md`, e.g. `_classes/lambdas.md`:
+
+   ```yaml
+   ---
+   title: Lambda Class
+   nickname: Legendary Lambdas
+   semester: SP27
+   group: lambda
+   order: 11
+   photo: images/media/lambdas.webp
+   educator: First "NICKNAME" Last
+   assistant_educator: First "NICKNAME" Last
+   song:
+     title: Song Name
+     artist: Artist
+     spotify: 2yd0XI7g0BhAgY9GkpPClU
+   motto: "The class motto."
+   ---
+   ```
+
+   - `order`: one more than the class before.
+   - `spotify`: the part of the song's link after `track/` and before any `?`.
+   - Leave out `assistant_educator`, `song` or `motto` if there isn't one.
+
+2. Put the class photo at the path in `photo`.
+
+The class page, the brothers page and the links between them are made for you.
+
+## Add a class reveal
+
+Create `media/pages/<class>s.md`:
+
+```yaml
 ---
-number: 99
-fn: First
-ln: Last
-mn: Middle
-image: images/bros/99lastname.webp
-group: theta
-role: undergrad
-description: "Nickname or short descriptor"
-ethinicity: Filipino
-major:
-- Computer Science
-father: 0
-children:
-- 0
-links:
-  instagram: https://instagram.com/example
-  twitter: https://twitter.com/example
-  linkedin: https://www.linkedin.com/in/example
+title: SP27 Lambda Class Reveal
+layout: reveal
+group: lambda
+order: 11
+description: "The latest class to cross into eternal brotherhood! Meet the Legendary Lambdas!"
+video: Hp6hnACVAJg
+educators:
+  - member: 42
+  - member: 53
+probate_masters:
+  - image: images/media/lambda/guest.webp
+    caption: "Someone from another chapter"
 ---
-
-# {{ page.fn }} {{ page.ln }} | {{ page.role }}
-
-## [{{ page.group | capitalize }} Class](/brothers/{{ page.group }}s)
-
-Ethinicity: {{ page.ethinicity }}
-
-Major: {{ page.major | join: ', ' }}
 ```
 
-Notes:
-- Use `ethinicity:` exactly as the site template expects.
-- `major:` is a list and will be joined with commas in the page.
-- `father:` and `children:` are lineage fields; use `0` for no value.
+- `video`: the YouTube id, the part of the link after `v=`.
+- List people by member number, or with an `image` and `caption`.
+- New members are listed for you. Their photos come from `images/media/<group>/<number>.webp`, or their portrait if that's missing.
 
-### 3. Add the member image
+It appears on the media page automatically.
 
-- Place the image in `images/bros/`.
-- Use the same file name referenced by `image:`.
-- Prefer `.webp` for performance, but `.png` and `.jpg` also work.
-- With the Docker site running, make the small copies the Uji tree uses (it falls back to the full-size photo, which is slow): `docker compose exec site sh _tools/uji-thumbs.sh`
+## Update the eboard
 
-### 4. Choose the right `group` and `role`
+Edit `_data/eboard.yaml`, and replace the photos in `images/eboard/`.
 
-- `group` controls which class page the member appears on.
-- Common groups: `charter`, `alpha`, `beta`, `gamgam`, `delta`, `epsilon`, `zeta`, `eta`, `theta`.
-- `role` is usually `undergrad` or `alumni`.
-
-### 5. Confirm the member appears correctly
-
-- Preview the site locally.
-- Visit `/members/<slug>` for the member page.
-- Visit `/brothers/<group>s/` to confirm the member appears in the class page.
-
-### 6. Commit your changes
-
-- Add the new `_members/<filename>.md` file.
-- Add the image file under `images/bros/` if applicable.
-- Commit with a clear message, e.g. `Add new member 99 Lastname`.
-
-
-
-## Adding a New Class
-
-Class pages live under `brothers/<group>s/index.md`. Each class page shows class metadata and uses the `members` collection to display members whose `group` matches the class.
-
-### 1. Create the class page
-
-- Create a folder named with the plural class group, for example: `brothers/thetas/`.
-- Create `brothers/thetas/index.md` inside that folder.
-- Set the page front matter to use the `brothers` layout and give it a title.
-
-Example:
-
-```md
----
-title: Theta Class
-author: 
-layout: brothers
----
-
-## Theta Class "Tensei Thetas" | FA25
-{:.center}
-**New Member Educator**: Guanzhou “STEEZY” Zheng
-{:.center}
-**Assistant New Member Educator**: Alex “CHIKΛ” Zhang
-{:.center}
-**Class Song**: _Bye Bye Bye_ by NSYNC
-{:.center}
-**Class Motto**: _"You were never meant to fit in – you were meant to become."_
-{:.center}
-
-{% include components/list.html data="members" component="components/portrait" filters="group: theta" %}
-```
-
-### 2. Match the class group string
-
-- The `filters="group: theta"` line must match the member `group` value exactly.
-- If the class folder is `brothers/zetas/`, use `group: zeta` on member files.
-
-### 3. Update the main brothers page
-
-Add the new class to `/brothers/index.md` so it appears in the class grid and site navigation.
-
-Example update for the grid area:
-
-```liquid
-{% include figure.html image="images/media/thetas.webp" caption="Theta Class - Tensei Thetas" link="/brothers/thetas/" %}
-```
-
-If the class is new, add a new section on `/brothers/index.md` with the same class metadata and an include filter for `group: <group>`.
-
-### 4. Confirm the class page works
-
-- Preview the site locally.
-- Visit `/brothers/<group>s/`.
-- Confirm the class list shows the correct members.
-- Confirm the `/brothers/` page links to the new class.
-
-### 5. Commit your changes
-
-- Add the new `brothers/<group>s/index.md` file.
-- Update `brothers/index.md` if needed.
-- Commit with a message like `Add new class page for Theta`.
-
-## Notes
-
-- `_config.yaml` sets `_members/` pages to use the `member` layout automatically.
-- Class pages use the `brothers` layout and a member list include.
-- `group` is the core connection between member pages and class pages.
-
-
-## Updating the Eboard
-
-GO to `/_data/eboard.yaml`
-Update the name, position image and link
-Example:
-
-```md
+```yaml
 - name: Justin Bailey
   position: President
   image: images/eboard/president.webp
   link: 48jbailey
 ```
-- Please Please Please don't include the Educator on the eboard, 
-- For the link: use the filename of the people holding the position in _members folder
-- Update the image at the `images/eboard` folder as well
 
+- `link` is the name of their file in `_members/`, without `.md`.
+- **Please don't put the educator on the eboard!**
+- Update the president's email in `contact/index.md` too.
+
+## Add a page to the menu
+
+Give the page a `nav` section. It shows up in the header and on the home page:
+
+```yaml
+nav:
+  order: 8
+  tooltip: Shown when you hover
+```
+
+## Where the code is
+
+| Folder | What's in it |
+| --- | --- |
+| `_layouts/` | The frame for each kind of page. All of them build on `base.html`. |
+| `_includes/components/` | Reusable pieces: portrait, card, figure, button... |
+| `_includes/layout/` | The header, footer and page head |
+| `_styles/base/`, `layout/`, `components/` | Styles for the whole site, listed in `main.scss` |
+| `_styles/pages/` | Styles for one kind of page |
+| `_scripts/site/` | Scripts that run on every page |
+| `_scripts/pages/` | Scripts for one kind of page |
+| `_plugins/filters.rb` | Extra commands the templates use |
+| `vendor/` in `_styles` and `_scripts` | Other people's code. Don't edit. |
+
+To give a layout its own style or script, list it at the top of the layout. For example, `_layouts/rush.html` has:
+
+```yaml
+styles: [pages/rush]
+scripts: [pages/rush]
+```

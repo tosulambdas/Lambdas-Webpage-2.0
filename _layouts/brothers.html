@@ -1,14 +1,6 @@
-<!DOCTYPE html>
-<html lang="en" data-dark="false">
-{% include layout/head.html %}
-
-<body class = "site-shell">
-  {% include layout/header.html %}
-  {% include components/scroll-to-top.html %}
-  <main class="page-content">
-    {% include content.html content=content %}
-  </main>
-  {% include layout/footer.html %}
-</body>
-
-</html>
+---
+layout: default
+body_class: site-shell
+main_class: page-content
+---
+{{ content }}

@@ -1,0 +1,10 @@
+{%- comment -%} A centred row of people. See person.html for how to list them. {%- endcomment -%}
+{% if include.people.size == 1 %}
+  {% include components/person.html person=include.people.first size="300px" %}
+{% else %}
+  <div class="grid grid-two" data-style="square">
+    {% for person in include.people %}
+      {% include components/person.html person=person size="300px" %}
+    {% endfor %}
+  </div>
+{% endif %}

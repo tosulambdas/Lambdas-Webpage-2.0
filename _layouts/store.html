@@ -1,21 +1,15 @@
-<!DOCTYPE html>
-<html lang="en" data-dark="false">
-{% include layout/head.html %}
+---
+layout: base
+body_class: site-shell
+styles: [pages/store]
+scripts: [pages/cart]
+---
+<main class="webstore-container site-main-fill">
+  {{ content }}
+</main>
 
-<body class="site-shell">
-  {% include layout/header.html %}
-  {% include components/scroll-to-top.html %}
-
-  <main class="webstore-container site-main-fill">
-    {{ content }}
-  </main>
-
-  {% comment %}
-  {% include cart.html %}
-  {% include checkout.html %}
-  {% endcomment %}
-
-  {% include layout/footer.html %}
-</body>
-
-</html>
+{% comment %}
+  Turn these on when the store opens:
+  {% include store/cart.html %}
+  {% include store/checkout.html %}
+{% endcomment %}

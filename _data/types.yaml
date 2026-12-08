@@ -61,18 +61,6 @@ search:
 
 # social media
 
-orcid:
-  icon: fa-brands fa-orcid
-  text: ORCID
-  tooltip: ORCID
-  link: https://orcid.org/$VALUE
-
-google-scholar:
-  icon: fa-brands fa-google
-  text: Google Scholar
-  tooltip: Google Scholar
-  link: https://scholar.google.com/citations?user=$VALUE
-
 github:
   icon: fa-brands fa-github
   text: GitHub
@@ -134,43 +122,6 @@ warning:
 error:
   icon: fa-solid fa-ban
   color: "#ef4444"
-
-# publications
-
-paper:
-  icon: fa-solid fa-scroll
-  text: Paper
-  tooltip: Paper
-
-book:
-  icon: fa-solid fa-book
-  text: Book
-  tooltip: Book
-
-article:
-  icon: fa-solid fa-newspaper
-  text: Article
-  tooltip: Article
-
-journal:
-  icon: fa-regular fa-newspaper
-  text: Journal
-  tooltip: Journal
-
-preprint:
-  icon: fa-regular fa-eye
-  text: Preprint
-  tooltip: Preprint
-
-unpublished:
-  icon: fa-regular fa-eye
-  text: Unpublished
-  tooltip: Unpublished
-
-manubot:
-  icon: manubot.svg
-  text: Manubot
-  tooltip: Manubot
 
 # software
 

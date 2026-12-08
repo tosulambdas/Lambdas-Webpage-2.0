@@ -5,8 +5,6 @@ nav:
   order: 4
   tooltip: Interested in joining?
 ---
-{% assign members = site.members | default: empty %}
-{% assign actives = site.members | where: "role", "undergrad" %}
 
 # Welcome to Lambda Phi Epsilon Rush!
 

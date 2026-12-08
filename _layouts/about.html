@@ -1,15 +1,7 @@
-<!DOCTYPE html>
-<html lang="en" data-dark="false">
-{% include layout/head.html %}
-
-<body>
-  {% include layout/header.html %}
-  {% include components/scroll-to-top.html %}
-  <main>
-    {% include content.html content=content %}
-    {% include components/philanthropy-banner.html %}
-  </main>
-  {% include layout/footer.html %}
-</body>
-
-</html>
+---
+layout: base
+---
+<main>
+  {% include layout/content.html content=content %}
+  {% include components/banner.html %}
+</main>
