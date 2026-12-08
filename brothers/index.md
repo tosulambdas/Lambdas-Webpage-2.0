@@ -33,6 +33,7 @@ Classes
 {% include figure.html image="images/media/etas.webp" caption="Eta Class - Eternal Etas" link="/brothers/etas/" %}
 {% include figure.html image="images/media/thetas.webp" caption="Theta Class - Tensei Thetas" link="/brothers/thetas/" %}
 {% include figure.html image="images/media/iotas.webp" caption="Iota Class - Immortal Iotas" link="/brothers/iotas/" %}
+{% include figure.html image="images/media/kappas.webp" caption="Kappa Class - Kaisen Kappas" link="/brothers/kappas/" %}
 {% endcapture %}
 
 {% include grid.html style="square" content=content %}
@@ -201,6 +202,23 @@ Classes
 **Class Motto**: _"One generation plants the seed, another generation takes the shade."_
 {:.center}
 {% include components/list.html data="members" component="components/portrait" filters="group: iotas" %}
+
+{% include section.html %}
+{:.center}
+
+## Kappa Class "Kaisen Kappas" | FA26
+{:.center}
+**New Member Educator**: Jerry "JOΛT" Meng
+{:.center}
+**Assistant New Member Educator**: Jordan "ISΛGI" Kim
+{:.center}
+**Class Song**: _Outstanding_ by The Gap Band
+{:.center}
+![](https://open.spotify.com/track/2yd0XI7g0BhAgY9GkpPClU)
+{:.center}
+**Class Motto**: _"That's just how the cookie crumbles."_
+{:.center}
+{% include components/list.html data="members" component="components/portrait" filters="group: kappa" %}
 
 {% include section.html %}
 {:.center}

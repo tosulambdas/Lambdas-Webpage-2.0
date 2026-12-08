@@ -12,7 +12,7 @@ major:
 - Electrical & Computer Engineering
 father: 52
 children:
--
+- 71
 links:
   instagram: andrewang16
   twitter:

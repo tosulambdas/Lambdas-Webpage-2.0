@@ -63,6 +63,7 @@ Notes:
 - Place the image in `images/bros/`.
 - Use the same file name referenced by `image:`.
 - Prefer `.webp` for performance, but `.png` and `.jpg` also work.
+- With the Docker site running, make the small copies the Uji tree uses (it falls back to the full-size photo, which is slow): `docker compose exec site sh _tools/uji-thumbs.sh`
 
 ### 4. Choose the right `group` and `role`
 

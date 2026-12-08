@@ -2,49 +2,25 @@
 layout: null
 permalink: /ujis/data.json
 ---
-
+{%- comment -%}
+  Built from the _members folder. "father" is the big's number (0 = no big).
+  Photos use images/bros/thumbs/ when there is one; run _tools/uji-thumbs.sh to make them.
+{%- endcomment -%}
+{%- assign sorted_members = site.members | sort: "number" -%}
 [
+{%- for member in sorted_members -%}
+  {%- assign thumb = member.image | replace: "images/bros/", "images/bros/thumbs/" | file_exists -%}
+  {%- assign full = member.image | file_exists -%}
+  {%- assign photo = thumb | default: full -%}
+  {%- if photo -%}{%- assign photo = photo | relative_url -%}{%- endif -%}
   {
-    "id": "0",
-    "data": {
-      "fn": "OSU",
-      "ln": "Lambdas",
-      "desc": "A family of OSU Lambdas",
-      "image": "{{ '/images/background.webp' | relative_url }}",
-      "label": "OSU Lambdas"
-    },
-    "rels": {
-      "spouses": [],
-      "children": [
-        {%- assign root_members = site.members | where: "father", 0 | sort: "number" -%}
-        {%- for member in root_members -%}
-          "{{ member.number }}"{% unless forloop.last %},{% endunless %}
-        {%- endfor -%}
-      ]
-    },
-    "main": true
-  }
-  {%- assign sorted_members = site.members | sort: "number" -%}
-  {%- for member in sorted_members -%}
-  ,{
-    "id": "{{ member.number }}",
-    "data": {
-      "fn": {{ member.fn | default: "" | jsonify }},
-      "ln": {{ member.ln | default: "" | jsonify }},
-      "label": {{ member.description | default: member.fn | jsonify }},
-      "desc": {{ member.fn | append: " " | append: member.ln | strip | jsonify }},
-      "image": {{ member.image | relative_url | jsonify }}
-    },
-    "rels": {
-      "father": "{% if member.father and member.father != '' %}{{ member.father }}{% else %}0{% endif %}",
-      "spouses": [],
-      "children": [
-        {%- assign child_members = site.members | where: "father", member.number | sort: "number" -%}
-        {%- for child in child_members -%}
-          "{{ child.number }}"{% unless forloop.last %},{% endunless %}
-        {%- endfor -%}
-      ]
-    }
-  }
-  {%- endfor -%}
+    "id": {{ member.number }},
+    "father": {{ member.father | default: 0 }},
+    "name": {{ member.fn | append: " " | append: member.ln | strip | jsonify }},
+    "label": {{ member.description | default: member.fn | jsonify }},
+    "class": {{ member.group | replace: "gamgam", "gamma" | replace: "iotas", "iota" | capitalize | jsonify }},
+    "image": {{ photo | jsonify }},
+    "url": {{ member.url | relative_url | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
 ]

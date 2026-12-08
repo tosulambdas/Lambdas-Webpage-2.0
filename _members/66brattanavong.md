@@ -12,7 +12,7 @@ major:
 - Electrical & Computer Engineering
 father: 50
 children:
--
+- 72
 links:
   instagram: boppy.r
   twitter:

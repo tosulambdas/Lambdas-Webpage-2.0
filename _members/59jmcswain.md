@@ -12,7 +12,7 @@ major:
 - Chemical Engineering
 father: 19
 children:
--
+- 76
 links:
   instagram: j_mcswain99
   twitter:

@@ -12,7 +12,7 @@ major:
 - Accounting
 father: 47
 children:
--
+- 74
 links:
   instagram: dylan.fabonan
   twitter:

@@ -1,0 +1,344 @@
+// Uji family tree (see ujis/uji.js)
+
+.uji {
+  flex: 1;
+  position: relative;
+  min-height: 70vh;
+  background: var(--background-alt);
+  font-size: 1rem;
+
+  button {
+    margin: 0;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+}
+
+.uji-view {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  overflow: clip;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+
+  &.is-dragging,
+  &.is-dragging * {
+    cursor: grabbing !important;
+  }
+}
+
+.uji-error {
+  margin-top: 120px;
+}
+
+.uji-world {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+
+  svg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  path {
+    fill: none;
+    stroke: var(--gray);
+    stroke-width: 2;
+  }
+
+  path.is-on {
+    stroke: var(--primary);
+    stroke-width: 4;
+  }
+
+  &.is-focused path:not(.is-on) {
+    opacity: 0.2;
+  }
+
+  &.is-focused .uji-node:not(.is-on) {
+    opacity: 0.25;
+  }
+}
+
+// centred on its point: the photo, then the label below
+.uji-node {
+  position: absolute;
+  width: 116px;
+  height: 80px;
+  margin: -40px 0 0 -58px !important;
+  padding: 0;
+  border: none;
+  background: none;
+
+  &:focus {
+    outline: none;
+  }
+
+  &:hover .uji-face,
+  &.is-picked .uji-face,
+  &:focus-visible .uji-face {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px var(--primary);
+  }
+}
+
+.uji-face {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  width: 80px;
+  height: 80px;
+  margin: 0 auto;
+  border: 3px solid var(--background);
+  border-radius: 50%;
+  background: #42538f;
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: var(--semi-bold);
+  overflow: hidden;
+
+  img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.uji-root .uji-face {
+  background: var(--primary);
+}
+
+.uji-number,
+.uji-label {
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  margin-top: 4px;
+  padding: 1px 6px;
+  border-radius: var(--rounded);
+  background: var(--background-alt);
+  line-height: 1.2;
+  transform: translateX(-50%);
+}
+
+.uji-number {
+  color: var(--gray);
+  font-size: 0.8rem;
+}
+
+.uji-label {
+  top: calc(100% + 16px);
+  width: max-content;
+  max-width: 120px;
+  font-size: 0.9rem;
+  font-weight: var(--semi-bold);
+}
+
+// zoomed out: nicknames are too small to read, so show big numbers
+.uji-world.is-far {
+  .uji-label {
+    display: none;
+  }
+
+  .uji-number {
+    color: var(--text);
+    font-size: 1.9rem;
+    font-weight: var(--bold);
+  }
+}
+
+.uji-bar {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  display: flex;
+  gap: 8px;
+  max-width: calc(100% - 24px);
+
+  select {
+    min-width: 0;
+    height: 40px;
+    padding: 0 8px;
+    border: solid 1px var(--light-gray);
+    border-radius: var(--rounded);
+    background: var(--background);
+    color: var(--text);
+    font: inherit;
+    box-shadow: var(--shadow);
+  }
+}
+
+.uji-search {
+  position: relative;
+  flex: 1 1 220px;
+  min-width: 140px;
+}
+
+.uji-results {
+  position: absolute;
+  top: 44px;
+  left: 0;
+  width: max(100%, 240px);
+  border: solid 1px var(--light-gray);
+  border-radius: var(--rounded);
+  background: var(--background);
+  box-shadow: var(--shadow);
+  text-align: left;
+  z-index: 2;
+
+  button {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 8px 12px;
+    border: none;
+    background: none;
+    text-align: left;
+  }
+
+  button:hover,
+  button:focus {
+    outline: none;
+    background: var(--overlay);
+  }
+
+  span {
+    font-size: 0.85rem;
+  }
+
+  p {
+    margin: 0;
+    padding: 8px 12px;
+  }
+}
+
+.uji-zoom {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  display: flex;
+  gap: 4px;
+
+  button {
+    min-width: 40px;
+    height: 40px;
+    padding: 0 10px;
+    border: solid 1px var(--light-gray);
+    border-radius: var(--rounded);
+    background: var(--background);
+    box-shadow: var(--shadow);
+  }
+
+  button:hover {
+    border-color: var(--primary);
+  }
+}
+
+.uji-panel {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  width: 290px;
+  max-height: calc(100% - 24px);
+  padding: 16px;
+  border: solid 1px var(--light-gray);
+  border-radius: 8px;
+  background: var(--background);
+  box-shadow: var(--shadow);
+  text-align: left;
+  overflow: auto;
+}
+
+.uji .uji-close {
+  position: absolute;
+  right: 4px;
+  top: 4px;
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: none;
+  font-size: 1.4rem;
+}
+
+.uji-who {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-right: 24px;
+
+  .uji-face {
+    width: 64px;
+    height: 64px;
+    margin: 0;
+  }
+
+  div {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    line-height: 1.4;
+  }
+}
+
+.uji-class {
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
+
+.uji-kin {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+
+  span {
+    min-width: 52px;
+  }
+
+  button {
+    padding: 5px 10px;
+    border: solid 1px var(--light-gray);
+    border-radius: 16px;
+    background: none;
+    font-size: 0.9rem;
+  }
+
+  button:hover {
+    border-color: var(--primary);
+  }
+}
+
+.uji-link {
+  display: inline-block;
+  margin-top: 14px;
+}
+
+@media (max-width: 700px) {
+  .uji-panel {
+    left: 12px;
+    top: auto;
+    bottom: 12px;
+    width: auto;
+    max-height: 45%;
+  }
+
+  // the panel takes the bottom of the screen on phones
+  .uji:has(.uji-panel:not([hidden])) .uji-zoom {
+    display: none;
+  }
+}

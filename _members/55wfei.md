@@ -12,7 +12,8 @@ major:
 - Industrial Systems Engineering
 father: 40
 children:
--
+- 73
+- 75
 links:
   instagram: will.feywy
   twitter:
