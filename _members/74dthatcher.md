@@ -12,7 +12,7 @@ major:
 - Nuclear Engineering
 father: 58
 links:
-  instagram:
+  instagram: dez.jt
   twitter:
-  linkedin:
+  linkedin: desmondjthatcher
 ---

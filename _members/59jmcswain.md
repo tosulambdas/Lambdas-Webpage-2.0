@@ -7,7 +7,7 @@ image: images/bros/59jmcswain.webp
 group: eta
 role: undergrad
 description: VULCΛN
-ethnicity: THE Japanese
+ethnicity: Japanese
 major:
 - Chemical Engineering
 father: 19

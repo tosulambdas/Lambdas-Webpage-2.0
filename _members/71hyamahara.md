@@ -12,7 +12,7 @@ major:
 - Air Transportation & Aviation Management
 father: 64
 links:
-  instagram:
+  instagram: y1hta
   twitter:
-  linkedin:
+  linkedin: hinatayamahara
 ---

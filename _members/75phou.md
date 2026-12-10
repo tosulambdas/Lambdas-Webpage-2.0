@@ -12,7 +12,7 @@ major:
 - Mechanical Engineering
 father: 55
 links:
-  instagram:
+  instagram: pheyu._
   twitter:
-  linkedin:
+  linkedin: cheng-yun-hou-2b30b5295
 ---

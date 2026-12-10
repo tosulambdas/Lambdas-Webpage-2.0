@@ -12,7 +12,7 @@ major:
 - Finance
 father: 66
 links:
-  instagram:
+  instagram: iyyad.als
   twitter:
-  linkedin:
+  linkedin: iyyadals
 ---

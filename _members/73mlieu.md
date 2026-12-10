@@ -12,7 +12,7 @@ major:
 - Operations Management
 father: 55
 links:
-  instagram:
+  instagram: m_lieu16
   twitter:
-  linkedin:
+  linkedin: michael-lieu-634ab0334
 ---

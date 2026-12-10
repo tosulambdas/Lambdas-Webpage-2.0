@@ -12,7 +12,7 @@ major:
 - Aerospace Engineering
 father: 59
 links:
-  instagram:
+  instagram: vinhllai
   twitter:
-  linkedin:
+  linkedin: vinhlaiosu
 ---
