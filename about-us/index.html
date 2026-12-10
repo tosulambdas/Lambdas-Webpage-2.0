@@ -95,67 +95,43 @@
   <link href="https://use.fontawesome.com/releases/v6.3.0/css/all.css" rel="stylesheet">
 </noscript>
 
-  <!-- third party styles -->
-<!-- https://stylishthemes.github.io/Syntax-Themes/pygments/ -->
+  <!-- code highlighting -->
 <link href="https://cdn.jsdelivr.net/gh/StylishThemes/Syntax-Themes/pygments/css-github/pygments-tomorrow-night-eighties.css" rel="stylesheet">
 
-<!-- primary bundled stylesheet -->
+<!-- whole site -->
 <link href="/_styles/main.css" rel="stylesheet">
 
-<!-- store page specific stylesheet -->
+<!-- this page's layout -->
 
 
-  <!-- third party scripts -->
+  <!-- tooltips -->
 <script src="https://unpkg.com/@popperjs/core@2" defer></script>
 <script src="https://unpkg.com/tippy.js@6" defer></script>
-<script src="https://unpkg.com/mark.js@8" defer></script>
 
-<!-- include all js in scripts folder -->
+<!-- whole site: everything in _scripts/site -->
 
 
-  <script src="/_scripts/base/anchors.js"></script>
+  <script src="/_scripts/site/anchors.js"></script>
 
-  <script src="/_scripts/base/dark-mode.js"></script>
+  <script src="/_scripts/site/dark-mode.js"></script>
 
-  <script src="/_scripts/base/search.js"></script>
+  <script src="/_scripts/site/scroll-to-top.js"></script>
 
-  <script src="/_scripts/components/scroll-to-top.js"></script>
+  <script src="/_scripts/site/site-search.js"></script>
 
-  <script src="/_scripts/components/tooltip.js"></script>
+  <script src="/_scripts/site/tooltip.js"></script>
 
-  <script src="/_scripts/components/traditoin-image-gallery.js"></script>
 
-  <script src="/_scripts/fetch-tags.js"></script>
-
-  <script src="/_scripts/orgchart.js"></script>
-
-  <script src="/_scripts/scroll.js"></script>
-
-  <script src="/_scripts/site-search.js"></script>
-
-  <script src="/_scripts/store/cart.js"></script>
-
-  <script src="/_scripts/uji.js"></script>
+<!-- this page's layout -->
 
 
 </head>
 
 
 <body>
-  
-
-
-
-
-
-
-
-<header class="background" style="--image: url('/images/background.webp')" data-dark="true">
+  <header class="background" style="--image: url('/images/background.webp')" data-dark="true">
   <a href="/" class="home">
-    
-      <span class="logo">
-        
-          <?xml version="1.0" standalone="no"?>
+    <span class="logo"><?xml version="1.0" standalone="no"?>
 
 <svg version="1.0" xmlns="http://www.w3.org/2000/svg" width="76.000000pt" height="53.000000pt" viewbox="0 0 587.000000 425.000000" preserveaspectratio="xMidYMid meet">
 
@@ -201,69 +177,47 @@ m-394 -170 c21 -51 17 -105 -11 -162 -28 -56 -78 -100 -123 -109 -26 -5 -30
 0 1 -14 -3 -31z"></path>
 </g>
 </svg>
-
-        
-      </span>
-    
-    
-      <span class="title" data-tooltip="Home">
-        
-          <span>Lambda Phi Epsilon at THE Ohio State University</span>
-        
-        
-      </span>
-    
+</span>
+    <span class="title" data-tooltip="Home">
+      <span>Lambda Phi Epsilon at THE Ohio State University</span>
+      
+    </span>
   </a>
 
   <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
 
   <nav>
     
-    
-      
-    
-      
-        <a href="/about-us/" data-tooltip="Learn more about our chapter and our international history">
-          About Us
-        </a>
-      
-    
-      
-        <a href="/brothers/" data-tooltip="Meet the brothers of LPhiE">
-          Brothers
-        </a>
-      
-    
-      
-        <a href="/ujis/" data-tooltip="Look at our family tree!">
-          Ujis
-        </a>
-      
-    
-      
-        <a href="/rush/" data-tooltip="Interested in joining?">
-          Rush
-        </a>
-      
-    
-      
-        <a href="/media/" data-tooltip="Check out our highlights!">
-          Media
-        </a>
-      
-    
-      
-        <a href="/store/" data-tooltip="Interested in buying some Lambda Merch?">
-          Webstore
-        </a>
-      
-    
-      
-        <a href="/contact/" data-tooltip="Contact Us">
-          Contact
-        </a>
-      
-    
+
+  
+    <a href="/about-us/" data-tooltip="Learn more about our chapter and our international history">About Us</a>
+  
+
+  
+    <a href="/brothers/" data-tooltip="Meet the brothers of LPhiE">Brothers</a>
+  
+
+  
+    <a href="/ujis/" data-tooltip="Look at our family tree!">Ujis</a>
+  
+
+  
+    <a href="/rush/" data-tooltip="Interested in joining?">Rush</a>
+  
+
+  
+    <a href="/media/" data-tooltip="Check out our highlights!">Media</a>
+  
+
+  
+    <a href="/contact/" data-tooltip="Contact Us">Contact</a>
+  
+
+  
+    <a href="/store/" data-tooltip="Interested in buying some Lambda Merch?">Webstore</a>
+  
+
+
   </nav>
 </header>
 
@@ -271,27 +225,8 @@ m-394 -170 c21 -51 17 -105 -11 -162 -28 -56 -78 -100 -123 -109 -26 -5 -30
   Return to top ▲
 </button>
   <main>
-    <!--
-  modify main content of page:
-  - add section breaks
-  - attach section properties
-  - wrap each table in div to allow for scrolling
-  - filter out blank sections
--->
-
-
-
-
-
-
-
-
-  
-  
-  
-
   <section class="background" data-size="page">
-    <h1 class="center center" id="our-international-history">Our International History</h1>
+  <h1 class="center center" id="our-international-history">Our International History</h1>
 <p>Lambda Phi Epsilon International Fraternity Inc. was founded on February 25th, 1981 by principal founder Mr. Craig Ishigo along with eighteen other dedicated men at the University of California Los Angeles. The founding fathers aimed to go beyond the divided limitations faced by Asian-interest organizations on campus. Their vision was that the members would eventually become the leaders of their respective ethnic communities, and thus, close the gaps that separated the Asian American community through their affiliation with a common organization.
 <br>
 Learn more about it <a href="https://lambdaphiepsilon.com/about/">here</a></p>
@@ -309,12 +244,7 @@ Learn more about it <a href="https://lambdaphiepsilon.com/about/">here</a></p>
   
 </figure>
 
-<section class="center">
-  
-
-  
-
-</section>
+<section class="center"></section>
 
 <h1 class="center" id="our-chapter-history---the-twelve-tenshi-and-beyond">Our Chapter History - The Twelve Tenshi and Beyond</h1>
 <p>Lambda Phi Epsilon at THE Ohio State University was established on April 02, 2020 with the mission to change the community for the better. Led by principal founder Kenny Vo, a dedicated group of 12 men began their journey to bring Asian Awareness to campus. Ever since, Lambda Phi Epsilon has worked to grow and root Asian Heritage in the Columbus area.</p>
@@ -329,24 +259,13 @@ Learn more about it <a href="https://lambdaphiepsilon.com/about/">here</a></p>
   
 </figure>
 
-<section>
-  
-
-  
-
-</section>
+<section></section>
 
 <h2 class="center center" id="mission">Mission</h2>
 <p class="center">To guide men on a lifelong discovery of authenticity and personal growth.</p>
 <h2 class="center" id="vision">Vision</h2>
 <p class="center">A world where Lambda men live authentic, fulfilling lives and contribute through the pursuit of their noble purpose.</p>
-
-<section>
-  
-
-  
-
-</section>
+<section></section>
 
 <h2 class="center center" id="core-values">Core Values</h2>
 <p class="center"><strong>Wisdom</strong>: Pursuit of understanding and its positive application toward one’s life and the world.</p>
@@ -354,13 +273,7 @@ Learn more about it <a href="https://lambdaphiepsilon.com/about/">here</a></p>
 <p class="center"><strong>Cultural Heritage</strong>: Ideas and experiences of a people, transcending the world through generations.</p>
 <p class="center"><strong>Courageous Leadership</strong>: Integrity through action toward a more human world, especially in times of adversity.</p>
 <p class="center"><strong>Authenticity</strong>: Demonstration of one’s true self to the world, despite external expectations.</p>
-
-<section>
-  
-
-  
-
-</section>
+<section></section>
 
 <h1 class="center center" id="philanthropy">Philanthropy</h1>
 
@@ -378,53 +291,17 @@ Learn more about it <a href="https://lambdaphiepsilon.com/about/">here</a></p>
     </figcaption>
   
 </figure>
-  </section>
 
+</section>
 
-    <style>
-    .banner{
-        background-color: rgb(66, 83, 119);
-        display: grid;
-        grid-template-columns: 80% auto;
-    }
-    
-    .register-button {
-        display: inline-block;
-        padding: 10px;
-        margin: 10px;
-        font-size: 16px;
-        text-align: center;
-        text-decoration: none;
-        cursor: pointer;
-        border-width: 1px;
-        border-color: white;
-        border-radius: 50px;
-        background-color: rgb(66, 83, 119);
-        color: #fff;
-    }
-    
-    .register-button:hover {
-        background-color: rgb(84, 105, 150);
-    }
-</style>
-    
-<div class="banner">
-
-    <p style="margin: 3%;text-align: center; font-size: large; color: white">Joining the <strong>Be the Match</strong> ™ means volunteering to be listed as a potential blood stem cell donor, ready to save the life of any patient in need of a transplant. Be The Match. Save a Life.</p>
-    <button onclick="location.href='https://join.bethematch.org/LFE'" class="register-button">Register Now!</button>
-
+  <div class="banner">
+  <p>Joining the <strong>Be the Match</strong> ™ means volunteering to be listed as a potential blood stem cell donor, ready to save the life of any patient in need of a transplant. Be The Match. Save a Life.</p>
+  <button onclick="location.href='https://join.bethematch.org/LFE'" class="register-button">Register Now!</button>
 </div>
-  </main>
-  
 
+</main>
 
-<footer class="background" style="--image: url('/images/background.webp')" data-dark="true" data-size="wide">
-  <!--
-    <div>
-      Extra details like contact info or address
-    </div>
-  -->
-
+  <footer class="background" style="--image: url('/images/background.webp')" data-dark="true" data-size="wide">
   <div>
     
       

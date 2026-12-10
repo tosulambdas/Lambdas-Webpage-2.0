@@ -1,940 +1,577 @@
-[
-  {
-    "id": "0",
-    "data": {
-      "fn": "OSU",
-      "ln": "Lambdas",
-      "desc": "A family of OSU Lambdas",
-      "image": "/images/background.webp",
-      "label": "OSU Lambdas"
-    },
-    "rels": {
-      "spouses": [],
-      "children": ["1","2","3","4","5","7","8","9","10","11","12"]
-    },
-    "main": true
-  },{
-    "id": "1",
-    "data": {
-      "fn": "Echan",
-      "ln": "Chan",
-      "label": "Doc McStuffins",
-      "desc": "Echan Chan",
-      "image": "/images/bros/1echan.webp"
-    },
-    "rels": {
-      "father": "0",
-      "spouses": [],
-      "children": ["13","37"]
-    }
-  },{
-    "id": "2",
-    "data": {
-      "fn": "Nicholas",
-      "ln": "Dang",
-      "label": "Cookin Mama",
-      "desc": "Nicholas Dang",
-      "image": "/images/bros/2ndang.webp"
-    },
-    "rels": {
-      "father": "0",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "3",
-    "data": {
-      "fn": "Sean",
-      "ln": "Dupiano",
-      "label": "Wumbo",
-      "desc": "Sean Dupiano",
-      "image": "/images/bros/3sdupiano.webp"
-    },
-    "rels": {
-      "father": "0",
-      "spouses": [],
-      "children": ["15","19"]
-    }
-  },{
-    "id": "4",
-    "data": {
-      "fn": "Kent",
-      "ln": "Hoang",
-      "label": "Thunderclap",
-      "desc": "Kent Hoang",
-      "image": "/images/bros/4khoang.webp"
-    },
-    "rels": {
-      "father": "0",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "5",
-    "data": {
-      "fn": "Alex",
-      "ln": "Nguyen",
-      "label": "Rule 34",
-      "desc": "Alex Nguyen",
-      "image": "/images/bros/5anguyen.webp"
-    },
-    "rels": {
-      "father": "0",
-      "spouses": [],
-      "children": ["27","29"]
-    }
-  },{
-    "id": "7",
-    "data": {
-      "fn": "Trace",
-      "ln": "Nguyen",
-      "label": "¿Winnie the Who?",
-      "desc": "Trace Nguyen",
-      "image": "/images/bros/7tnguyen.webp"
-    },
-    "rels": {
-      "father": "0",
-      "spouses": [],
-      "children": ["23","26"]
-    }
-  },{
-    "id": "8",
-    "data": {
-      "fn": "Wesley",
-      "ln": "Nguyen",
-      "label": "Phony Hawk",
-      "desc": "Wesley Nguyen",
-      "image": "/images/bros/8wnguyen.webp"
-    },
-    "rels": {
-      "father": "0",
-      "spouses": [],
-      "children": ["14","21"]
-    }
-  },{
-    "id": "9",
-    "data": {
-      "fn": "Tagumpay",
-      "ln": "Sison",
-      "label": "Pillowtalk",
-      "desc": "Tagumpay Sison",
-      "image": "/images/bros/9tsison.webp"
-    },
-    "rels": {
-      "father": "0",
-      "spouses": [],
-      "children": ["16"]
-    }
-  },{
-    "id": "10",
-    "data": {
-      "fn": "Jerry",
-      "ln": "Ta",
-      "label": "Brock",
-      "desc": "Jerry Ta",
-      "image": "/images/bros/10jta.webp"
-    },
-    "rels": {
-      "father": "0",
-      "spouses": [],
-      "children": ["18"]
-    }
-  },{
-    "id": "11",
-    "data": {
-      "fn": "Kenny",
-      "ln": "Truong",
-      "label": "SBD",
-      "desc": "Kenny Truong",
-      "image": "/images/bros/11ktruong.webp"
-    },
-    "rels": {
-      "father": "0",
-      "spouses": [],
-      "children": ["20"]
-    }
-  },{
-    "id": "12",
-    "data": {
-      "fn": "Kenny",
-      "ln": "Vo",
-      "label": "M.I.R.I.O",
-      "desc": "Kenny Vo",
-      "image": "/images/bros/12kvo.webp"
-    },
-    "rels": {
-      "father": "0",
-      "spouses": [],
-      "children": ["32","47"]
-    }
-  },{
-    "id": "13",
-    "data": {
-      "fn": "Sonny",
-      "ln": "Vuong",
-      "label": "CASΛNOVA",
-      "desc": "Sonny Vuong",
-      "image": "/images/bros/13svuong.webp"
-    },
-    "rels": {
-      "father": "1",
-      "spouses": [],
-      "children": ["43"]
-    }
-  },{
-    "id": "14",
-    "data": {
-      "fn": "Jared",
-      "ln": "Malto",
-      "label": "NOMΛD",
-      "desc": "Jared Malto",
-      "image": "/images/bros/14jmalto.webp"
-    },
-    "rels": {
-      "father": "8",
-      "spouses": [],
-      "children": ["40"]
-    }
-  },{
-    "id": "15",
-    "data": {
-      "fn": "Tyler",
-      "ln": "Liu",
-      "label": "Re:Zerø",
-      "desc": "Tyler Liu",
-      "image": "/images/bros/15tliu.webp"
-    },
-    "rels": {
-      "father": "3",
-      "spouses": [],
-      "children": ["22"]
-    }
-  },{
-    "id": "16",
-    "data": {
-      "fn": "Joshua",
-      "ln": "Amponsah",
-      "label": "Zoro",
-      "desc": "Joshua Amponsah",
-      "image": "/images/bros/16jamponsah.webp"
-    },
-    "rels": {
-      "father": "9",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "18",
-    "data": {
-      "fn": "Andrew",
-      "ln": "Garcia",
-      "label": "PΛNCHAM",
-      "desc": "Andrew Garcia",
-      "image": "/images/bros/18agarcia.webp"
-    },
-    "rels": {
-      "father": "10",
-      "spouses": [],
-      "children": ["24","38"]
-    }
-  },{
-    "id": "19",
-    "data": {
-      "fn": "Ayoub",
-      "ln": "Benaaouinate",
-      "label": "PLUTUS",
-      "desc": "Ayoub Benaaouinate",
-      "image": "/images/bros/19abenaaouinate.webp"
-    },
-    "rels": {
-      "father": "3",
-      "spouses": [],
-      "children": ["59"]
-    }
-  },{
-    "id": "20",
-    "data": {
-      "fn": "Ethan",
-      "ln": "Chau",
-      "label": "ΛERO",
-      "desc": "Ethan Chau",
-      "image": "/images/bros/20echau.webp"
-    },
-    "rels": {
-      "father": "11",
-      "spouses": [],
-      "children": ["45"]
-    }
-  },{
-    "id": "21",
-    "data": {
-      "fn": "Hamzah",
-      "ln": "Chaudhry",
-      "label": "ΛRETE",
-      "desc": "Hamzah Chaudhry",
-      "image": "/images/bros/21hchaudhry.webp"
-    },
-    "rels": {
-      "father": "8",
-      "spouses": [],
-      "children": ["31"]
-    }
-  },{
-    "id": "22",
-    "data": {
-      "fn": "Alex",
-      "ln": "Chiu",
-      "label": "REYN",
-      "desc": "Alex Chiu",
-      "image": "/images/bros/22achiu.webp"
-    },
-    "rels": {
-      "father": "15",
-      "spouses": [],
-      "children": ["28","30","39"]
-    }
-  },{
-    "id": "23",
-    "data": {
-      "fn": "Michael",
-      "ln": "Joo",
-      "label": "ΛLGORHYTHM",
-      "desc": "Michael Joo",
-      "image": "/images/bros/23mjoo.webp"
-    },
-    "rels": {
-      "father": "7",
-      "spouses": [],
-      "children": ["44"]
-    }
-  },{
-    "id": "24",
-    "data": {
-      "fn": "James",
-      "ln": "Li",
-      "label": "NBA CHUNGBOY",
-      "desc": "James Li",
-      "image": "/images/bros/24jli.webp"
-    },
-    "rels": {
-      "father": "18",
-      "spouses": [],
-      "children": ["41"]
-    }
-  },{
-    "id": "26",
-    "data": {
-      "fn": "Dante",
-      "ln": "Le",
-      "label": "uncHEΛRTed",
-      "desc": "Dante Le",
-      "image": "/images/bros/26dle.webp"
-    },
-    "rels": {
-      "father": "7",
-      "spouses": [],
-      "children": ["46"]
-    }
-  },{
-    "id": "27",
-    "data": {
-      "fn": "Sam",
-      "ln": "Zhang",
-      "label": "MIRΛI",
-      "desc": "Sam Zhang",
-      "image": "/images/bros/27szhang.webp"
-    },
-    "rels": {
-      "father": "5",
-      "spouses": [],
-      "children": ["42"]
-    }
-  },{
-    "id": "28",
-    "data": {
-      "fn": "Jason",
-      "ln": "Zhang",
-      "label": "MONΛRCH",
-      "desc": "Jason Zhang",
-      "image": "/images/bros/28jzhang.webp"
-    },
-    "rels": {
-      "father": "22",
-      "spouses": [],
-      "children": ["54"]
-    }
-  },{
-    "id": "29",
-    "data": {
-      "fn": "Yury",
-      "ln": "Pozdneev",
-      "label": "ODM",
-      "desc": "Yury Pozdneev",
-      "image": "/images/bros/29ypozdneev.webp"
-    },
-    "rels": {
-      "father": "5",
-      "spouses": [],
-      "children": ["33","61"]
-    }
-  },{
-    "id": "30",
-    "data": {
-      "fn": "Zilai",
-      "ln": "Wang",
-      "label": "SEKKI",
-      "desc": "Zilai Wang",
-      "image": "/images/bros/30zwang.webp"
-    },
-    "rels": {
-      "father": "22",
-      "spouses": [],
-      "children": ["35"]
-    }
-  },{
-    "id": "31",
-    "data": {
-      "fn": "Mark",
-      "ln": "Wang",
-      "label": "T. LΛW",
-      "desc": "Mark Wang",
-      "image": "/images/bros/31mwang.webp"
-    },
-    "rels": {
-      "father": "21",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "32",
-    "data": {
-      "fn": "William",
-      "ln": "Lim",
-      "label": "E.S.C.A.N.O.R",
-      "desc": "William Lim",
-      "image": "/images/bros/32wlim.webp"
-    },
-    "rels": {
-      "father": "12",
-      "spouses": [],
-      "children": ["36"]
-    }
-  },{
-    "id": "33",
-    "data": {
-      "fn": "Junho",
-      "ln": "Choi",
-      "label": "MΛLPHON",
-      "desc": "Junho Choi",
-      "image": "/images/bros/33jchoi.webp"
-    },
-    "rels": {
-      "father": "29",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "35",
-    "data": {
-      "fn": "Alex",
-      "ln": "Zhang",
-      "label": "CHIKΛ",
-      "desc": "Alex Zhang",
-      "image": "/images/bros/35azhang.webp"
-    },
-    "rels": {
-      "father": "30",
-      "spouses": [],
-      "children": ["56"]
-    }
-  },{
-    "id": "36",
-    "data": {
-      "fn": "Adam",
-      "ln": "Huang",
-      "label": "Λ.S.T.A",
-      "desc": "Adam Huang",
-      "image": "/images/bros/36ahuang.webp"
-    },
-    "rels": {
-      "father": "32",
-      "spouses": [],
-      "children": ["53"]
-    }
-  },{
-    "id": "37",
-    "data": {
-      "fn": "Kristian",
-      "ln": "Janevski",
-      "label": "MESSIDONIΛ",
-      "desc": "Kristian Janevski",
-      "image": "/images/bros/37kjanevski.webp"
-    },
-    "rels": {
-      "father": "1",
-      "spouses": [],
-      "children": ["51"]
-    }
-  },{
-    "id": "38",
-    "data": {
-      "fn": "Joseph",
-      "ln": "Li",
-      "label": "BTΛ",
-      "desc": "Joseph Li",
-      "image": "/images/bros/38jli.webp"
-    },
-    "rels": {
-      "father": "18",
-      "spouses": [],
-      "children": ["48"]
-    }
-  },{
-    "id": "39",
-    "data": {
-      "fn": "Matthew",
-      "ln": "Gong",
-      "label": "iMΛJINe",
-      "desc": "Matthew Gong",
-      "image": "/images/bros/39mgong.webp"
-    },
-    "rels": {
-      "father": "22",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "40",
-    "data": {
-      "fn": "Guanzhou",
-      "ln": "Zheng",
-      "label": "STEEZY",
-      "desc": "Guanzhou Zheng",
-      "image": "/images/bros/40gzheng.webp"
-    },
-    "rels": {
-      "father": "14",
-      "spouses": [],
-      "children": ["52","55"]
-    }
-  },{
-    "id": "41",
-    "data": {
-      "fn": "Padraig",
-      "ln": "Hurley",
-      "label": "ΛSTRO",
-      "desc": "Padraig Hurley",
-      "image": "/images/bros/41phurley.webp"
-    },
-    "rels": {
-      "father": "24",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "42",
-    "data": {
-      "fn": "Jerry",
-      "ln": "Meng",
-      "label": "JOΛT",
-      "desc": "Jerry Meng",
-      "image": "/images/bros/42jmeng.webp"
-    },
-    "rels": {
-      "father": "27",
-      "spouses": [],
-      "children": ["65"]
-    }
-  },{
-    "id": "43",
-    "data": {
-      "fn": "Harrison",
-      "ln": "Thow",
-      "label": "VΛPRE",
-      "desc": "Harrison Thow",
-      "image": "/images/bros/43hthow.webp"
-    },
-    "rels": {
-      "father": "13",
-      "spouses": [],
-      "children": ["49"]
-    }
-  },{
-    "id": "44",
-    "data": {
-      "fn": "Verich",
-      "ln": "Luu",
-      "label": "ΛPOLLO",
-      "desc": "Verich Luu",
-      "image": "/images/bros/44vluu.webp"
-    },
-    "rels": {
-      "father": "23",
-      "spouses": [],
-      "children": ["50"]
-    }
-  },{
-    "id": "45",
-    "data": {
-      "fn": "Kyle",
-      "ln": "Nguyen",
-      "label": "PIONEER",
-      "desc": "Kyle Nguyen",
-      "image": "/images/bros/45knguyen.webp"
-    },
-    "rels": {
-      "father": "20",
-      "spouses": [],
-      "children": ["57"]
-    }
-  },{
-    "id": "46",
-    "data": {
-      "fn": "Ethan",
-      "ln": "Liu",
-      "label": "DΛ VINCI",
-      "desc": "Ethan Liu",
-      "image": "/images/bros/46eliu.webp"
-    },
-    "rels": {
-      "father": "26",
-      "spouses": [],
-      "children": ["60"]
-    }
-  },{
-    "id": "47",
-    "data": {
-      "fn": "Woojae",
-      "ln": "Kim",
-      "label": "H.Y.U.G.A",
-      "desc": "Woojae Kim",
-      "image": "/images/bros/47wkim.webp"
-    },
-    "rels": {
-      "father": "12",
-      "spouses": [],
-      "children": ["58"]
-    }
-  },{
-    "id": "48",
-    "data": {
-      "fn": "Justin",
-      "ln": "Bailey",
-      "label": "YUSUKE",
-      "desc": "Justin Bailey",
-      "image": "/images/bros/48jbailey.webp"
-    },
-    "rels": {
-      "father": "38",
-      "spouses": [],
-      "children": ["62","63"]
-    }
-  },{
-    "id": "49",
-    "data": {
-      "fn": "Samuel",
-      "ln": "Miller",
-      "label": "HIM-CHΛN",
-      "desc": "Samuel Miller",
-      "image": "/images/bros/49smiller.webp"
-    },
-    "rels": {
-      "father": "43",
-      "spouses": [],
-      "children": ["70"]
-    }
-  },{
-    "id": "50",
-    "data": {
-      "fn": "Bryan",
-      "ln": "Phandone",
-      "label": "GODZILLΛ",
-      "desc": "Bryan Phandone",
-      "image": "/images/bros/50bphandone.webp"
-    },
-    "rels": {
-      "father": "44",
-      "spouses": [],
-      "children": ["66"]
-    }
-  },{
-    "id": "51",
-    "data": {
-      "fn": "Ryan",
-      "ln": "Nguyen",
-      "label": "HΛVEN",
-      "desc": "Ryan Nguyen",
-      "image": "/images/bros/51rnguyen.webp"
-    },
-    "rels": {
-      "father": "37",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "52",
-    "data": {
-      "fn": "Roy",
-      "ln": "Wang",
-      "label": "ΛURORIΛLIS",
-      "desc": "Roy Wang",
-      "image": "/images/bros/52rwang.webp"
-    },
-    "rels": {
-      "father": "40",
-      "spouses": [],
-      "children": ["64"]
-    }
-  },{
-    "id": "53",
-    "data": {
-      "fn": "Jordan",
-      "ln": "Kim",
-      "label": "ISΛGI",
-      "desc": "Jordan Kim",
-      "image": "/images/bros/53jkim.webp"
-    },
-    "rels": {
-      "father": "36",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "54",
-    "data": {
-      "fn": "Jason",
-      "ln": "Lin",
-      "label": "VIRTUOSO",
-      "desc": "Jason Lin",
-      "image": "/images/bros/54jlin.webp"
-    },
-    "rels": {
-      "father": "28",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "55",
-    "data": {
-      "fn": "William",
-      "ln": "Fei",
-      "label": "SUPERNOVΛ",
-      "desc": "William Fei",
-      "image": "/images/bros/55wfei.webp"
-    },
-    "rels": {
-      "father": "40",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "56",
-    "data": {
-      "fn": "Matthew",
-      "ln": "Tamayo",
-      "label": "MUSΛ",
-      "desc": "Matthew Tamayo",
-      "image": "/images/bros/56mtamayo.webp"
-    },
-    "rels": {
-      "father": "35",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "57",
-    "data": {
-      "fn": "Austin",
-      "ln": "Pham",
-      "label": "PΛTHFINDER",
-      "desc": "Austin Pham",
-      "image": "/images/bros/57apham.webp"
-    },
-    "rels": {
-      "father": "45",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "58",
-    "data": {
-      "fn": "Dylan",
-      "ln": "Fabonan",
-      "label": "E.R.E.N",
-      "desc": "Dylan Fabonan",
-      "image": "/images/bros/58dfabonan.webp"
-    },
-    "rels": {
-      "father": "47",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "59",
-    "data": {
-      "fn": "Jace",
-      "ln": "Mcswain",
-      "label": "VULCΛN",
-      "desc": "Jace Mcswain",
-      "image": "/images/bros/59jmcswain.webp"
-    },
-    "rels": {
-      "father": "19",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "60",
-    "data": {
-      "fn": "Brandon",
-      "ln": "Phan",
-      "label": "OBSIDIΛN",
-      "desc": "Brandon Phan",
-      "image": "/images/bros/60bphan.webp"
-    },
-    "rels": {
-      "father": "46",
-      "spouses": [],
-      "children": ["69"]
-    }
-  },{
-    "id": "61",
-    "data": {
-      "fn": "Jonathan",
-      "ln": "Nguyen",
-      "label": "SCORCH",
-      "desc": "Jonathan Nguyen",
-      "image": "/images/bros/61jnguyen.webp"
-    },
-    "rels": {
-      "father": "29",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "62",
-    "data": {
-      "fn": "Howie",
-      "ln": "Dao",
-      "label": "p.e.k.k.Λ.",
-      "desc": "Howie Dao",
-      "image": "/images/bros/62hdao.webp"
-    },
-    "rels": {
-      "father": "48",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "63",
-    "data": {
-      "fn": "Geraldo",
-      "ln": "Tengker",
-      "label": "SOUL",
-      "desc": "Geraldo Tengker",
-      "image": "/images/bros/63gtengker.webp"
-    },
-    "rels": {
-      "father": "48",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "64",
-    "data": {
-      "fn": "Andrew",
-      "ln": "Wang",
-      "label": "HΛLIAN",
-      "desc": "Andrew Wang",
-      "image": "/images/bros/64awang.webp"
-    },
-    "rels": {
-      "father": "52",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "65",
-    "data": {
-      "fn": "Steven",
-      "ln": "Luo",
-      "label": "TΛCHYON",
-      "desc": "Steven Luo",
-      "image": "/images/bros/65sluo.webp"
-    },
-    "rels": {
-      "father": "42",
-      "spouses": [],
-      "children": ["67","68"]
-    }
-  },{
-    "id": "66",
-    "data": {
-      "fn": "Boppy",
-      "ln": "Rattanavong",
-      "label": "MERLIN",
-      "desc": "Boppy Rattanavong",
-      "image": "/images/bros/66brattanavong.webp"
-    },
-    "rels": {
-      "father": "50",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "67",
-    "data": {
-      "fn": "Kenny",
-      "ln": "Ngo",
-      "label": "SΛINT",
-      "desc": "Kenny Ngo",
-      "image": "/images/bros/67kngo.webp"
-    },
-    "rels": {
-      "father": "65",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "68",
-    "data": {
-      "fn": "Dexter",
-      "ln": "Wu",
-      "label": "ΛTLΛS",
-      "desc": "Dexter Wu",
-      "image": "/images/bros/68dwu.webp"
-    },
-    "rels": {
-      "father": "65",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "69",
-    "data": {
-      "fn": "Skylar",
-      "ln": "Kavayong",
-      "label": "HIKΛR!",
-      "desc": "Skylar Kavayong",
-      "image": "/images/bros/69skavayong.webp"
-    },
-    "rels": {
-      "father": "60",
-      "spouses": [],
-      "children": []
-    }
-  },{
-    "id": "70",
-    "data": {
-      "fn": "Alvin",
-      "ln": "Zheng",
-      "label": "ΛRCHER",
-      "desc": "Alvin Zheng",
-      "image": "/images/bros/70azheng.webp"
-    },
-    "rels": {
-      "father": "49",
-      "spouses": [],
-      "children": []
-    }
+[{
+    "id": 1,
+    "father": 0,
+    "name": "Echan Chan",
+    "label": "Doc McStuffins",
+    "class": "Charter",
+    "image": "/images/bros/thumbs/1echan.webp",
+    "url": "/members/1echan.html"
+  },{
+    "id": 2,
+    "father": 0,
+    "name": "Nicholas Dang",
+    "label": "Cookin Mama",
+    "class": "Charter",
+    "image": "/images/bros/thumbs/2ndang.webp",
+    "url": "/members/2ndang.html"
+  },{
+    "id": 3,
+    "father": 0,
+    "name": "Sean Dupiano",
+    "label": "Wumbo",
+    "class": "Charter",
+    "image": "/images/bros/thumbs/3sdupiano.webp",
+    "url": "/members/3sdupiano.html"
+  },{
+    "id": 4,
+    "father": 0,
+    "name": "Kent Hoang",
+    "label": "Thunderclap",
+    "class": "Charter",
+    "image": "/images/bros/thumbs/4khoang.webp",
+    "url": "/members/4khoang.html"
+  },{
+    "id": 5,
+    "father": 0,
+    "name": "Alex Nguyen",
+    "label": "Rule 34",
+    "class": "Charter",
+    "image": "/images/bros/thumbs/5anguyen.webp",
+    "url": "/members/5anguyen.html"
+  },{
+    "id": 7,
+    "father": 0,
+    "name": "Trace Nguyen",
+    "label": "¿Winnie the Who?",
+    "class": "Charter",
+    "image": "/images/bros/thumbs/7tnguyen.webp",
+    "url": "/members/7tnguyen.html"
+  },{
+    "id": 8,
+    "father": 0,
+    "name": "Wesley Nguyen",
+    "label": "Phony Hawk",
+    "class": "Charter",
+    "image": "/images/bros/thumbs/8wnguyen.webp",
+    "url": "/members/8wnguyen.html"
+  },{
+    "id": 9,
+    "father": 0,
+    "name": "Tagumpay Sison",
+    "label": "Pillowtalk",
+    "class": "Charter",
+    "image": "/images/bros/thumbs/9tsison.webp",
+    "url": "/members/9tsison.html"
+  },{
+    "id": 10,
+    "father": 0,
+    "name": "Jerry Ta",
+    "label": "Brock",
+    "class": "Charter",
+    "image": "/images/bros/thumbs/10jta.webp",
+    "url": "/members/10jta.html"
+  },{
+    "id": 11,
+    "father": 0,
+    "name": "Kenny Truong",
+    "label": "SBD",
+    "class": "Charter",
+    "image": "/images/bros/thumbs/11ktruong.webp",
+    "url": "/members/11ktruong.html"
+  },{
+    "id": 12,
+    "father": 0,
+    "name": "Kenny Vo",
+    "label": "M.I.R.I.O",
+    "class": "Charter",
+    "image": "/images/bros/thumbs/12kvo.webp",
+    "url": "/members/12kvo.html"
+  },{
+    "id": 13,
+    "father": 1,
+    "name": "Sonny Vuong",
+    "label": "CASΛNOVA",
+    "class": "Alpha",
+    "image": "/images/bros/thumbs/13svuong.webp",
+    "url": "/members/13svuong.html"
+  },{
+    "id": 14,
+    "father": 8,
+    "name": "Jared Malto",
+    "label": "NOMΛD",
+    "class": "Alpha",
+    "image": "/images/bros/thumbs/14jmalto.webp",
+    "url": "/members/14jmalto.html"
+  },{
+    "id": 15,
+    "father": 3,
+    "name": "Tyler Liu",
+    "label": "Re:Zerø",
+    "class": "Alpha",
+    "image": "/images/bros/thumbs/15tliu.webp",
+    "url": "/members/15tliu.html"
+  },{
+    "id": 16,
+    "father": 9,
+    "name": "Joshua Amponsah",
+    "label": "Zoro",
+    "class": "Alpha",
+    "image": "/images/bros/thumbs/16jamponsah.webp",
+    "url": "/members/16jamponsah.html"
+  },{
+    "id": 18,
+    "father": 10,
+    "name": "Andrew Garcia",
+    "label": "PΛNCHAM",
+    "class": "Alpha",
+    "image": "/images/bros/thumbs/18agarcia.webp",
+    "url": "/members/18agarcia.html"
+  },{
+    "id": 19,
+    "father": 3,
+    "name": "Ayoub Benaaouinate",
+    "label": "PLUTUS",
+    "class": "Beta",
+    "image": "/images/bros/thumbs/19abenaaouinate.webp",
+    "url": "/members/19abenaaouinate.html"
+  },{
+    "id": 20,
+    "father": 11,
+    "name": "Ethan Chau",
+    "label": "ΛERO",
+    "class": "Beta",
+    "image": "/images/bros/thumbs/20echau.webp",
+    "url": "/members/20echau.html"
+  },{
+    "id": 21,
+    "father": 8,
+    "name": "Hamzah Chaudhry",
+    "label": "ΛRETE",
+    "class": "Beta",
+    "image": "/images/bros/thumbs/21hchaudhry.webp",
+    "url": "/members/21hchaudhry.html"
+  },{
+    "id": 22,
+    "father": 15,
+    "name": "Alex Chiu",
+    "label": "REYN",
+    "class": "Beta",
+    "image": "/images/bros/thumbs/22achiu.webp",
+    "url": "/members/22achiu.html"
+  },{
+    "id": 23,
+    "father": 7,
+    "name": "Michael Joo",
+    "label": "ΛLGORHYTHM",
+    "class": "Beta",
+    "image": "/images/bros/thumbs/23mjoo.webp",
+    "url": "/members/23mjoo.html"
+  },{
+    "id": 24,
+    "father": 18,
+    "name": "James Li",
+    "label": "NBA CHUNGBOY",
+    "class": "Beta",
+    "image": "/images/bros/thumbs/24jli.webp",
+    "url": "/members/24jli.html"
+  },{
+    "id": 26,
+    "father": 7,
+    "name": "Dante Le",
+    "label": "uncHEΛRTed",
+    "class": "Gamma",
+    "image": "/images/bros/thumbs/26dle.webp",
+    "url": "/members/26dle.html"
+  },{
+    "id": 27,
+    "father": 5,
+    "name": "Sam Zhang",
+    "label": "MIRΛI",
+    "class": "Gamma",
+    "image": "/images/bros/thumbs/27szhang.webp",
+    "url": "/members/27szhang.html"
+  },{
+    "id": 28,
+    "father": 22,
+    "name": "Jason Zhang",
+    "label": "MONΛRCH",
+    "class": "Gamma",
+    "image": "/images/bros/thumbs/28jzhang.webp",
+    "url": "/members/28jzhang.html"
+  },{
+    "id": 29,
+    "father": 5,
+    "name": "Yury Pozdneev",
+    "label": "ODM",
+    "class": "Gamma",
+    "image": "/images/bros/thumbs/29ypozdneev.webp",
+    "url": "/members/29ypozdneev.html"
+  },{
+    "id": 30,
+    "father": 22,
+    "name": "Zilai Wang",
+    "label": "SEKKI",
+    "class": "Gamma",
+    "image": "/images/bros/thumbs/30zwang.webp",
+    "url": "/members/30zwang.html"
+  },{
+    "id": 31,
+    "father": 21,
+    "name": "Mark Wang",
+    "label": "T. LΛW",
+    "class": "Gamma",
+    "image": "/images/bros/thumbs/31mwang.webp",
+    "url": "/members/31mwang.html"
+  },{
+    "id": 32,
+    "father": 12,
+    "name": "William Lim",
+    "label": "E.S.C.A.N.O.R",
+    "class": "Gamma",
+    "image": "/images/bros/thumbs/32wlim.webp",
+    "url": "/members/32wlim.html"
+  },{
+    "id": 33,
+    "father": 29,
+    "name": "Junho Choi",
+    "label": "MΛLPHON",
+    "class": "Delta",
+    "image": "/images/bros/thumbs/33jchoi.webp",
+    "url": "/members/33jchoi.html"
+  },{
+    "id": 35,
+    "father": 30,
+    "name": "Alex Zhang",
+    "label": "CHIKΛ",
+    "class": "Delta",
+    "image": "/images/bros/thumbs/35azhang.webp",
+    "url": "/members/35azhang.html"
+  },{
+    "id": 36,
+    "father": 32,
+    "name": "Adam Huang",
+    "label": "Λ.S.T.A",
+    "class": "Delta",
+    "image": "/images/bros/thumbs/36ahuang.webp",
+    "url": "/members/36ahuang.html"
+  },{
+    "id": 37,
+    "father": 1,
+    "name": "Kristian Janevski",
+    "label": "MESSIDONIΛ",
+    "class": "Delta",
+    "image": "/images/bros/thumbs/37kjanevski.webp",
+    "url": "/members/37kjanevski.html"
+  },{
+    "id": 38,
+    "father": 18,
+    "name": "Joseph Li",
+    "label": "BTΛ",
+    "class": "Delta",
+    "image": "/images/bros/thumbs/38jli.webp",
+    "url": "/members/38jli.html"
+  },{
+    "id": 39,
+    "father": 22,
+    "name": "Matthew Gong",
+    "label": "iMΛJINe",
+    "class": "Delta",
+    "image": "/images/bros/thumbs/39mgong.webp",
+    "url": "/members/39mgong.html"
+  },{
+    "id": 40,
+    "father": 14,
+    "name": "Guanzhou Zheng",
+    "label": "STEEZY",
+    "class": "Delta",
+    "image": "/images/bros/thumbs/40gzheng.webp",
+    "url": "/members/40gzheng.html"
+  },{
+    "id": 41,
+    "father": 24,
+    "name": "Padraig Hurley",
+    "label": "ΛSTRO",
+    "class": "Delta",
+    "image": "/images/bros/thumbs/41phurley.webp",
+    "url": "/members/41phurley.html"
+  },{
+    "id": 42,
+    "father": 27,
+    "name": "Jerry Meng",
+    "label": "JOΛT",
+    "class": "Delta",
+    "image": "/images/bros/thumbs/42jmeng.webp",
+    "url": "/members/42jmeng.html"
+  },{
+    "id": 43,
+    "father": 13,
+    "name": "Harrison Thow",
+    "label": "VΛPRE",
+    "class": "Delta",
+    "image": "/images/bros/thumbs/43hthow.webp",
+    "url": "/members/43hthow.html"
+  },{
+    "id": 44,
+    "father": 23,
+    "name": "Verich Luu",
+    "label": "ΛPOLLO",
+    "class": "Epsilon",
+    "image": "/images/bros/thumbs/44vluu.webp",
+    "url": "/members/44vluu.html"
+  },{
+    "id": 45,
+    "father": 20,
+    "name": "Kyle Nguyen",
+    "label": "PIONEER",
+    "class": "Epsilon",
+    "image": "/images/bros/thumbs/45knguyen.webp",
+    "url": "/members/45knguyen.html"
+  },{
+    "id": 46,
+    "father": 26,
+    "name": "Ethan Liu",
+    "label": "DΛ VINCI",
+    "class": "Epsilon",
+    "image": "/images/bros/thumbs/46eliu.webp",
+    "url": "/members/46eliu.html"
+  },{
+    "id": 47,
+    "father": 12,
+    "name": "Woojae Kim",
+    "label": "H.Y.U.G.A",
+    "class": "Epsilon",
+    "image": "/images/bros/thumbs/47wkim.webp",
+    "url": "/members/47wkim.html"
+  },{
+    "id": 48,
+    "father": 38,
+    "name": "Justin Bailey",
+    "label": "YUSUKE",
+    "class": "Epsilon",
+    "image": "/images/bros/thumbs/48jbailey.webp",
+    "url": "/members/48jbailey.html"
+  },{
+    "id": 49,
+    "father": 43,
+    "name": "Samuel Miller",
+    "label": "HIM-CHΛN",
+    "class": "Epsilon",
+    "image": "/images/bros/thumbs/49smiller.webp",
+    "url": "/members/49smiller.html"
+  },{
+    "id": 50,
+    "father": 44,
+    "name": "Bryan Phandone",
+    "label": "GODZILLΛ",
+    "class": "Zeta",
+    "image": "/images/bros/thumbs/50bphandone.webp",
+    "url": "/members/50bphandone.html"
+  },{
+    "id": 51,
+    "father": 37,
+    "name": "Ryan Nguyen",
+    "label": "HΛVEN",
+    "class": "Zeta",
+    "image": "/images/bros/thumbs/51rnguyen.webp",
+    "url": "/members/51rnguyen.html"
+  },{
+    "id": 52,
+    "father": 40,
+    "name": "Roy Wang",
+    "label": "ΛURORIΛLIS",
+    "class": "Zeta",
+    "image": "/images/bros/thumbs/52rwang.webp",
+    "url": "/members/52rwang.html"
+  },{
+    "id": 53,
+    "father": 36,
+    "name": "Jordan Kim",
+    "label": "ISΛGI",
+    "class": "Zeta",
+    "image": "/images/bros/thumbs/53jkim.webp",
+    "url": "/members/53jkim.html"
+  },{
+    "id": 54,
+    "father": 28,
+    "name": "Jason Lin",
+    "label": "VIRTUOSO",
+    "class": "Zeta",
+    "image": "/images/bros/thumbs/54jlin.webp",
+    "url": "/members/54jlin.html"
+  },{
+    "id": 55,
+    "father": 40,
+    "name": "William Fei",
+    "label": "SUPERNOVΛ",
+    "class": "Zeta",
+    "image": "/images/bros/thumbs/55wfei.webp",
+    "url": "/members/55wfei.html"
+  },{
+    "id": 56,
+    "father": 35,
+    "name": "Matthew Tamayo",
+    "label": "MUSΛ",
+    "class": "Eta",
+    "image": "/images/bros/thumbs/56mtamayo.webp",
+    "url": "/members/56mtamayo.html"
+  },{
+    "id": 57,
+    "father": 45,
+    "name": "Austin Pham",
+    "label": "PΛTHFINDER",
+    "class": "Eta",
+    "image": "/images/bros/thumbs/57apham.webp",
+    "url": "/members/57apham.html"
+  },{
+    "id": 58,
+    "father": 47,
+    "name": "Dylan Fabonan",
+    "label": "E.R.E.N",
+    "class": "Eta",
+    "image": "/images/bros/thumbs/58dfabonan.webp",
+    "url": "/members/58dfabonan.html"
+  },{
+    "id": 59,
+    "father": 19,
+    "name": "Jace Mcswain",
+    "label": "VULCΛN",
+    "class": "Eta",
+    "image": "/images/bros/thumbs/59jmcswain.webp",
+    "url": "/members/59jmcswain.html"
+  },{
+    "id": 60,
+    "father": 46,
+    "name": "Brandon Phan",
+    "label": "OBSIDIΛN",
+    "class": "Eta",
+    "image": "/images/bros/thumbs/60bphan.webp",
+    "url": "/members/60bphan.html"
+  },{
+    "id": 61,
+    "father": 29,
+    "name": "Jonathan Nguyen",
+    "label": "SCORCH",
+    "class": "Theta",
+    "image": "/images/bros/thumbs/61jnguyen.webp",
+    "url": "/members/61jnguyen.html"
+  },{
+    "id": 62,
+    "father": 48,
+    "name": "Howie Dao",
+    "label": "p.e.k.k.Λ.",
+    "class": "Theta",
+    "image": "/images/bros/thumbs/62hdao.webp",
+    "url": "/members/62hdao.html"
+  },{
+    "id": 63,
+    "father": 48,
+    "name": "Geraldo Tengker",
+    "label": "SOUL",
+    "class": "Theta",
+    "image": "/images/bros/thumbs/63gtengker.webp",
+    "url": "/members/63gtengker.html"
+  },{
+    "id": 64,
+    "father": 52,
+    "name": "Andrew Wang",
+    "label": "HΛLIAN",
+    "class": "Theta",
+    "image": "/images/bros/thumbs/64awang.webp",
+    "url": "/members/64awang.html"
+  },{
+    "id": 65,
+    "father": 42,
+    "name": "Steven Luo",
+    "label": "TΛCHYON",
+    "class": "Theta",
+    "image": "/images/bros/thumbs/65sluo.webp",
+    "url": "/members/65sluo.html"
+  },{
+    "id": 66,
+    "father": 50,
+    "name": "Boppy Rattanavong",
+    "label": "MERLIN",
+    "class": "Theta",
+    "image": "/images/bros/thumbs/66brattanavong.webp",
+    "url": "/members/66brattanavong.html"
+  },{
+    "id": 67,
+    "father": 65,
+    "name": "Kenny Ngo",
+    "label": "SΛINT",
+    "class": "Iota",
+    "image": "/images/bros/thumbs/67kngo.webp",
+    "url": "/members/67kngo.html"
+  },{
+    "id": 68,
+    "father": 65,
+    "name": "Dexter Wu",
+    "label": "ΛTLΛS",
+    "class": "Iota",
+    "image": "/images/bros/thumbs/68dwu.webp",
+    "url": "/members/68dwu.html"
+  },{
+    "id": 69,
+    "father": 60,
+    "name": "Skylar Kavayong",
+    "label": "HIKΛR!",
+    "class": "Iota",
+    "image": "/images/bros/thumbs/69skavayong.webp",
+    "url": "/members/69skavayong.html"
+  },{
+    "id": 70,
+    "father": 49,
+    "name": "Alvin Zheng",
+    "label": "ΛRCHER",
+    "class": "Iota",
+    "image": "/images/bros/thumbs/70azheng.webp",
+    "url": "/members/70azheng.html"
+  },{
+    "id": 71,
+    "father": 64,
+    "name": "Hinata Yamahara",
+    "label": "SORΛ",
+    "class": "Kappa",
+    "image": "/images/bros/thumbs/71hyamahara.webp",
+    "url": "/members/71hyamahara.html"
+  },{
+    "id": 72,
+    "father": 66,
+    "name": "Iyyad Al-Soufi",
+    "label": "NE.XUS",
+    "class": "Kappa",
+    "image": "/images/bros/thumbs/72ialsoufi.webp",
+    "url": "/members/72ialsoufi.html"
+  },{
+    "id": 73,
+    "father": 55,
+    "name": "Michael Lieu",
+    "label": "MΛVERICK",
+    "class": "Kappa",
+    "image": "/images/bros/thumbs/73mlieu.webp",
+    "url": "/members/73mlieu.html"
+  },{
+    "id": 74,
+    "father": 58,
+    "name": "Desmond Thatcher",
+    "label": "I.T.Λ.C.H.I",
+    "class": "Kappa",
+    "image": "/images/bros/thumbs/74dthatcher.webp",
+    "url": "/members/74dthatcher.html"
+  },{
+    "id": 75,
+    "father": 55,
+    "name": "Philip Hou",
+    "label": "WUKONG",
+    "class": "Kappa",
+    "image": "/images/bros/thumbs/75phou.webp",
+    "url": "/members/75phou.html"
+  },{
+    "id": 76,
+    "father": 59,
+    "name": "Vinh Lai",
+    "label": "PROMETHEUS",
+    "class": "Kappa",
+    "image": "/images/bros/thumbs/76vlai.webp",
+    "url": "/members/76vlai.html"
   }]

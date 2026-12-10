@@ -1,0 +1,31 @@
+.banner {
+  background-color: rgb(66, 83, 119);
+  display: grid;
+  grid-template-columns: 80% auto;
+}
+
+.register-button {
+  display: inline-block;
+  padding: 10px;
+  margin: 10px;
+  font-size: 16px;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  border-width: 1px;
+  border-color: white;
+  border-radius: 50px;
+  background-color: rgb(66, 83, 119);
+  color: #fff;
+}
+
+.register-button:hover {
+  background-color: rgb(84, 105, 150);
+}
+
+.banner p {
+  margin: 3%;
+  text-align: center;
+  font-size: large;
+  color: white;
+}

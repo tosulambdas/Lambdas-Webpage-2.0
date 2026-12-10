@@ -95,67 +95,43 @@
   <link href="https://use.fontawesome.com/releases/v6.3.0/css/all.css" rel="stylesheet">
 </noscript>
 
-  <!-- third party styles -->
-<!-- https://stylishthemes.github.io/Syntax-Themes/pygments/ -->
+  <!-- code highlighting -->
 <link href="https://cdn.jsdelivr.net/gh/StylishThemes/Syntax-Themes/pygments/css-github/pygments-tomorrow-night-eighties.css" rel="stylesheet">
 
-<!-- primary bundled stylesheet -->
+<!-- whole site -->
 <link href="/_styles/main.css" rel="stylesheet">
 
-<!-- store page specific stylesheet -->
+<!-- this page's layout -->
 
 
-  <!-- third party scripts -->
+  <!-- tooltips -->
 <script src="https://unpkg.com/@popperjs/core@2" defer></script>
 <script src="https://unpkg.com/tippy.js@6" defer></script>
-<script src="https://unpkg.com/mark.js@8" defer></script>
 
-<!-- include all js in scripts folder -->
+<!-- whole site: everything in _scripts/site -->
 
 
-  <script src="/_scripts/base/anchors.js"></script>
+  <script src="/_scripts/site/anchors.js"></script>
 
-  <script src="/_scripts/base/dark-mode.js"></script>
+  <script src="/_scripts/site/dark-mode.js"></script>
 
-  <script src="/_scripts/base/search.js"></script>
+  <script src="/_scripts/site/scroll-to-top.js"></script>
 
-  <script src="/_scripts/components/scroll-to-top.js"></script>
+  <script src="/_scripts/site/site-search.js"></script>
 
-  <script src="/_scripts/components/tooltip.js"></script>
+  <script src="/_scripts/site/tooltip.js"></script>
 
-  <script src="/_scripts/components/traditoin-image-gallery.js"></script>
 
-  <script src="/_scripts/fetch-tags.js"></script>
-
-  <script src="/_scripts/orgchart.js"></script>
-
-  <script src="/_scripts/scroll.js"></script>
-
-  <script src="/_scripts/site-search.js"></script>
-
-  <script src="/_scripts/store/cart.js"></script>
-
-  <script src="/_scripts/uji.js"></script>
+<!-- this page's layout -->
 
 
 </head>
 
 
 <body class="site-shell">
-  
-
-
-
-
-
-
-
-<header class="background" style="--image: url('/images/background.webp')" data-dark="true">
+  <header class="background" style="--image: url('/images/background.webp')" data-dark="true">
   <a href="/" class="home">
-    
-      <span class="logo">
-        
-          <?xml version="1.0" standalone="no"?>
+    <span class="logo"><?xml version="1.0" standalone="no"?>
 
 <svg version="1.0" xmlns="http://www.w3.org/2000/svg" width="76.000000pt" height="53.000000pt" viewbox="0 0 587.000000 425.000000" preserveaspectratio="xMidYMid meet">
 
@@ -201,69 +177,47 @@ m-394 -170 c21 -51 17 -105 -11 -162 -28 -56 -78 -100 -123 -109 -26 -5 -30
 0 1 -14 -3 -31z"></path>
 </g>
 </svg>
-
-        
-      </span>
-    
-    
-      <span class="title" data-tooltip="Home">
-        
-          <span>Lambda Phi Epsilon at THE Ohio State University</span>
-        
-        
-      </span>
-    
+</span>
+    <span class="title" data-tooltip="Home">
+      <span>Lambda Phi Epsilon at THE Ohio State University</span>
+      
+    </span>
   </a>
 
   <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
 
   <nav>
     
-    
-      
-    
-      
-        <a href="/about-us/" data-tooltip="Learn more about our chapter and our international history">
-          About Us
-        </a>
-      
-    
-      
-        <a href="/brothers/" data-tooltip="Meet the brothers of LPhiE">
-          Brothers
-        </a>
-      
-    
-      
-        <a href="/ujis/" data-tooltip="Look at our family tree!">
-          Ujis
-        </a>
-      
-    
-      
-        <a href="/rush/" data-tooltip="Interested in joining?">
-          Rush
-        </a>
-      
-    
-      
-        <a href="/media/" data-tooltip="Check out our highlights!">
-          Media
-        </a>
-      
-    
-      
-        <a href="/store/" data-tooltip="Interested in buying some Lambda Merch?">
-          Webstore
-        </a>
-      
-    
-      
-        <a href="/contact/" data-tooltip="Contact Us">
-          Contact
-        </a>
-      
-    
+
+  
+    <a href="/about-us/" data-tooltip="Learn more about our chapter and our international history">About Us</a>
+  
+
+  
+    <a href="/brothers/" data-tooltip="Meet the brothers of LPhiE">Brothers</a>
+  
+
+  
+    <a href="/ujis/" data-tooltip="Look at our family tree!">Ujis</a>
+  
+
+  
+    <a href="/rush/" data-tooltip="Interested in joining?">Rush</a>
+  
+
+  
+    <a href="/media/" data-tooltip="Check out our highlights!">Media</a>
+  
+
+  
+    <a href="/contact/" data-tooltip="Contact Us">Contact</a>
+  
+
+  
+    <a href="/store/" data-tooltip="Interested in buying some Lambda Merch?">Webstore</a>
+  
+
+
   </nav>
 </header>
 
@@ -271,316 +225,171 @@ m-394 -170 c21 -51 17 -105 -11 -162 -28 -56 -78 -100 -123 -109 -26 -5 -30
   Return to top ▲
 </button>
   <main class="page-content">
-    <!--
-  modify main content of page:
-  - add section breaks
-  - attach section properties
-  - wrap each table in div to allow for scrolling
-  - filter out blank sections
--->
-
-
-
-
-
-
-
-
-  
-  
-  
-
   <section class="background" data-size="page">
-    <h2 class="center" id="charter-class-twelve-tenshi--sp20">Charter Class "Twelve Tenshi" | SP20</h2>
+  <h2 class="center" id="charter-class">Charter Class "Twelve Tenshi" | SP20</h2>
 <p class="center"><strong>New Member Educator</strong>: Zachary “Stephen Hawking” Antonius</p>
+
 <p class="center"><strong>Class Song</strong>: <em>Friends in Low Places</em> by Garth Brooks</p>
-<p class="center"><iframe id="media-73CLLmbqByFeUxURAJP9Ks" class="media" src="https://open.spotify.com/embed/track/73CLLmbqByFeUxURAJP9Ks?si=75a0c36db0794eb1" title="" width="100%" height="80" style="max-width: 600px;outline: none" allow="encrypted-media; picture-in-picture" frameborder="0" allowfullscreen></iframe></p>
+<p class="center"><iframe class="media" src="https://open.spotify.com/embed/track/73CLLmbqByFeUxURAJP9Ks" title="Spotify player" width="100%" height="80" style="max-width: 600px; outline: none" allow="encrypted-media; picture-in-picture" frameborder="0" allowfullscreen></iframe>
+</p>
 <p class="center"><strong>Class Motto</strong>: <em>“Don’t be sorry. Be Better.”</em></p>
 
 <div class="portrait-wrapper">
-  <a href="/members/1echan.html" class="portrait" data-style="" aria-label="Echan Chan">
+  <a href="/members/1echan.html" class="portrait" aria-label="Echan Chan">
     <img src="/images/bros/1echan.webp" class="portrait-image" alt="portrait of Echan Chan" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-text">
-        
-          <span class="portrait-name">
-            Echan Chan
-          </span>
-        
-
-        
-          <span class="portrait-role">
-            
-            <i class="icon fa-solid fa-graduation-cap"></i>
-            <span>#1 Doc McStuffins</span>
-          </span>
-        
+    <span class="portrait-text">
+      <span class="portrait-name">Echan Chan</span>
+      <span class="portrait-role">
+        <i class="icon fa-solid fa-graduation-cap"></i>
+        <span>#1 Doc McStuffins</span>
       </span>
-    
+    </span>
   </a>
 </div>
 
 <div class="portrait-wrapper">
-  <a href="/members/2ndang.html" class="portrait" data-style="" aria-label="Nicholas Dang">
+  <a href="/members/2ndang.html" class="portrait" aria-label="Nicholas Dang">
     <img src="/images/bros/2ndang.webp" class="portrait-image" alt="portrait of Nicholas Dang" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-text">
-        
-          <span class="portrait-name">
-            Nicholas Dang
-          </span>
-        
-
-        
-          <span class="portrait-role">
-            
-            <i class="icon fa-solid fa-graduation-cap"></i>
-            <span>#2 Cookin Mama</span>
-          </span>
-        
+    <span class="portrait-text">
+      <span class="portrait-name">Nicholas Dang</span>
+      <span class="portrait-role">
+        <i class="icon fa-solid fa-graduation-cap"></i>
+        <span>#2 Cookin Mama</span>
       </span>
-    
+    </span>
   </a>
 </div>
 
 <div class="portrait-wrapper">
-  <a href="/members/3sdupiano.html" class="portrait" data-style="" aria-label="Sean Dupiano">
+  <a href="/members/3sdupiano.html" class="portrait" aria-label="Sean Dupiano">
     <img src="/images/bros/3sdupiano.webp" class="portrait-image" alt="portrait of Sean Dupiano" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-text">
-        
-          <span class="portrait-name">
-            Sean Dupiano
-          </span>
-        
-
-        
-          <span class="portrait-role">
-            
-            <i class="icon fa-solid fa-graduation-cap"></i>
-            <span>#3 Wumbo</span>
-          </span>
-        
+    <span class="portrait-text">
+      <span class="portrait-name">Sean Dupiano</span>
+      <span class="portrait-role">
+        <i class="icon fa-solid fa-graduation-cap"></i>
+        <span>#3 Wumbo</span>
       </span>
-    
+    </span>
   </a>
 </div>
 
 <div class="portrait-wrapper">
-  <a href="/members/4khoang.html" class="portrait" data-style="" aria-label="Kent Hoang">
+  <a href="/members/4khoang.html" class="portrait" aria-label="Kent Hoang">
     <img src="/images/bros/4khoang.webp" class="portrait-image" alt="portrait of Kent Hoang" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-text">
-        
-          <span class="portrait-name">
-            Kent Hoang
-          </span>
-        
-
-        
-          <span class="portrait-role">
-            
-            <i class="icon fa-solid fa-graduation-cap"></i>
-            <span>#4 Thunderclap</span>
-          </span>
-        
+    <span class="portrait-text">
+      <span class="portrait-name">Kent Hoang</span>
+      <span class="portrait-role">
+        <i class="icon fa-solid fa-graduation-cap"></i>
+        <span>#4 Thunderclap</span>
       </span>
-    
+    </span>
   </a>
 </div>
 
 <div class="portrait-wrapper">
-  <a href="/members/5anguyen.html" class="portrait" data-style="" aria-label="Alex Nguyen">
+  <a href="/members/5anguyen.html" class="portrait" aria-label="Alex Nguyen">
     <img src="/images/bros/5anguyen.webp" class="portrait-image" alt="portrait of Alex Nguyen" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-text">
-        
-          <span class="portrait-name">
-            Alex Nguyen
-          </span>
-        
-
-        
-          <span class="portrait-role">
-            
-            <i class="icon fa-solid fa-graduation-cap"></i>
-            <span>#5 Rule 34</span>
-          </span>
-        
+    <span class="portrait-text">
+      <span class="portrait-name">Alex Nguyen</span>
+      <span class="portrait-role">
+        <i class="icon fa-solid fa-graduation-cap"></i>
+        <span>#5 Rule 34</span>
       </span>
-    
+    </span>
   </a>
 </div>
 
 <div class="portrait-wrapper">
-  <a href="/members/7tnguyen.html" class="portrait" data-style="" aria-label="Trace Nguyen">
+  <a href="/members/7tnguyen.html" class="portrait" aria-label="Trace Nguyen">
     <img src="/images/bros/7tnguyen.webp" class="portrait-image" alt="portrait of Trace Nguyen" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-text">
-        
-          <span class="portrait-name">
-            Trace Nguyen
-          </span>
-        
-
-        
-          <span class="portrait-role">
-            
-            <i class="icon fa-solid fa-graduation-cap"></i>
-            <span>#7 ¿Winnie the Who?</span>
-          </span>
-        
+    <span class="portrait-text">
+      <span class="portrait-name">Trace Nguyen</span>
+      <span class="portrait-role">
+        <i class="icon fa-solid fa-graduation-cap"></i>
+        <span>#7 ¿Winnie the Who?</span>
       </span>
-    
+    </span>
   </a>
 </div>
 
 <div class="portrait-wrapper">
-  <a href="/members/8wnguyen.html" class="portrait" data-style="" aria-label="Wesley Nguyen">
+  <a href="/members/8wnguyen.html" class="portrait" aria-label="Wesley Nguyen">
     <img src="/images/bros/8wnguyen.webp" class="portrait-image" alt="portrait of Wesley Nguyen" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-text">
-        
-          <span class="portrait-name">
-            Wesley Nguyen
-          </span>
-        
-
-        
-          <span class="portrait-role">
-            
-            <i class="icon fa-solid fa-graduation-cap"></i>
-            <span>#8 Phony Hawk</span>
-          </span>
-        
+    <span class="portrait-text">
+      <span class="portrait-name">Wesley Nguyen</span>
+      <span class="portrait-role">
+        <i class="icon fa-solid fa-graduation-cap"></i>
+        <span>#8 Phony Hawk</span>
       </span>
-    
+    </span>
   </a>
 </div>
 
 <div class="portrait-wrapper">
-  <a href="/members/9tsison.html" class="portrait" data-style="" aria-label="Tagumpay Sison">
+  <a href="/members/9tsison.html" class="portrait" aria-label="Tagumpay Sison">
     <img src="/images/bros/9tsison.webp" class="portrait-image" alt="portrait of Tagumpay Sison" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-text">
-        
-          <span class="portrait-name">
-            Tagumpay Sison
-          </span>
-        
-
-        
-          <span class="portrait-role">
-            
-            <i class="icon fa-solid fa-graduation-cap"></i>
-            <span>#9 Pillowtalk</span>
-          </span>
-        
+    <span class="portrait-text">
+      <span class="portrait-name">Tagumpay Sison</span>
+      <span class="portrait-role">
+        <i class="icon fa-solid fa-graduation-cap"></i>
+        <span>#9 Pillowtalk</span>
       </span>
-    
+    </span>
   </a>
 </div>
 
 <div class="portrait-wrapper">
-  <a href="/members/10jta.html" class="portrait" data-style="" aria-label="Jerry Ta">
+  <a href="/members/10jta.html" class="portrait" aria-label="Jerry Ta">
     <img src="/images/bros/10jta.webp" class="portrait-image" alt="portrait of Jerry Ta" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-text">
-        
-          <span class="portrait-name">
-            Jerry Ta
-          </span>
-        
-
-        
-          <span class="portrait-role">
-            
-            <i class="icon fa-solid fa-graduation-cap"></i>
-            <span>#10 Brock</span>
-          </span>
-        
+    <span class="portrait-text">
+      <span class="portrait-name">Jerry Ta</span>
+      <span class="portrait-role">
+        <i class="icon fa-solid fa-graduation-cap"></i>
+        <span>#10 Brock</span>
       </span>
-    
+    </span>
   </a>
 </div>
 
 <div class="portrait-wrapper">
-  <a href="/members/11ktruong.html" class="portrait" data-style="" aria-label="Kenny Truong">
+  <a href="/members/11ktruong.html" class="portrait" aria-label="Kenny Truong">
     <img src="/images/bros/11ktruong.webp" class="portrait-image" alt="portrait of Kenny Truong" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-text">
-        
-          <span class="portrait-name">
-            Kenny Truong
-          </span>
-        
-
-        
-          <span class="portrait-role">
-            
-            <i class="icon fa-solid fa-graduation-cap"></i>
-            <span>#11 SBD</span>
-          </span>
-        
+    <span class="portrait-text">
+      <span class="portrait-name">Kenny Truong</span>
+      <span class="portrait-role">
+        <i class="icon fa-solid fa-graduation-cap"></i>
+        <span>#11 SBD</span>
       </span>
-    
+    </span>
   </a>
 </div>
 
 <div class="portrait-wrapper">
-  <a href="/members/12kvo.html" class="portrait" data-style="" aria-label="Kenny Vo">
+  <a href="/members/12kvo.html" class="portrait" aria-label="Kenny Vo">
     <img src="/images/bros/12kvo.webp" class="portrait-image" alt="portrait of Kenny Vo" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-text">
-        
-          <span class="portrait-name">
-            Kenny Vo
-          </span>
-        
-
-        
-          <span class="portrait-role">
-            
-            <i class="icon fa-solid fa-graduation-cap"></i>
-            <span>#12 M.I.R.I.O</span>
-          </span>
-        
+    <span class="portrait-text">
+      <span class="portrait-name">Kenny Vo</span>
+      <span class="portrait-role">
+        <i class="icon fa-solid fa-graduation-cap"></i>
+        <span>#12 M.I.R.I.O</span>
       </span>
-    
+    </span>
   </a>
 </div>
 
-<section>
-  
 
-  
+
+
+
+<section></section>
+
+
 
 </section>
-  </section>
 
+</main>
 
-  </main>
-  
-
-
-<footer class="background" style="--image: url('/images/background.webp')" data-dark="true" data-size="wide">
-  <!--
-    <div>
-      Extra details like contact info or address
-    </div>
-  -->
-
+  <footer class="background" style="--image: url('/images/background.webp')" data-dark="true" data-size="wide">
   <div>
     
       

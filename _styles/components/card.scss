@@ -14,10 +14,6 @@
   vertical-align: top;
 }
 
-.card[data-style="small"] {
-  width: 250px;
-}
-
 .card-image img {
   aspect-ratio: 3 / 2;
   object-fit: cover;
@@ -35,8 +31,7 @@
   padding: 20px;
 }
 
-.card-text > *,
-.card-text > .tags {
+.card-text > * {
   margin: 0;
 }
 

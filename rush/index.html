@@ -2,15 +2,15 @@
 <html lang="en" data-dark="false">
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <!--
+  <!--
   put your analytics (e.g. Google Analytics) tracking code here
 -->
 
-    <!--
+  <!--
   put your search engine verification (e.g. Google Search Console) tag here
 -->
 
-    
+  
 
 
 
@@ -82,7 +82,7 @@
 
 <link rel="alternate" type="application/rss+xml" href="/feed.xml">
 
-    <!-- Google Fonts -->
+  <!-- Google Fonts -->
 <!-- automatically get url from fonts used in theme file -->
 
 <link rel="preconnect" href="https://fonts.gstatic.com">
@@ -95,156 +95,47 @@
   <link href="https://use.fontawesome.com/releases/v6.3.0/css/all.css" rel="stylesheet">
 </noscript>
 
-    <!-- third party styles -->
-<!-- https://stylishthemes.github.io/Syntax-Themes/pygments/ -->
+  <!-- code highlighting -->
 <link href="https://cdn.jsdelivr.net/gh/StylishThemes/Syntax-Themes/pygments/css-github/pygments-tomorrow-night-eighties.css" rel="stylesheet">
 
-<!-- primary bundled stylesheet -->
+<!-- whole site -->
 <link href="/_styles/main.css" rel="stylesheet">
 
-<!-- store page specific stylesheet -->
+<!-- this page's layout -->
+
+  <link href="/_styles/pages/rush.css" rel="stylesheet">
 
 
-    <!-- third party scripts -->
+  <!-- tooltips -->
 <script src="https://unpkg.com/@popperjs/core@2" defer></script>
 <script src="https://unpkg.com/tippy.js@6" defer></script>
-<script src="https://unpkg.com/mark.js@8" defer></script>
 
-<!-- include all js in scripts folder -->
-
-
-  <script src="/_scripts/base/anchors.js"></script>
-
-  <script src="/_scripts/base/dark-mode.js"></script>
-
-  <script src="/_scripts/base/search.js"></script>
-
-  <script src="/_scripts/components/scroll-to-top.js"></script>
-
-  <script src="/_scripts/components/tooltip.js"></script>
-
-  <script src="/_scripts/components/traditoin-image-gallery.js"></script>
-
-  <script src="/_scripts/fetch-tags.js"></script>
-
-  <script src="/_scripts/orgchart.js"></script>
-
-  <script src="/_scripts/scroll.js"></script>
-
-  <script src="/_scripts/site-search.js"></script>
-
-  <script src="/_scripts/store/cart.js"></script>
-
-  <script src="/_scripts/uji.js"></script>
+<!-- whole site: everything in _scripts/site -->
 
 
-    <style>
+  <script src="/_scripts/site/anchors.js"></script>
 
-        main {
-            background-color: var(--background);
-            color: var(--text);
-        }
-        h7 {
-            text-align: center;
-            font-size: xx-large;
-            margin-bottom: auto;
-        }
+  <script src="/_scripts/site/dark-mode.js"></script>
 
-        .join-us-section {
-            display: grid;
-            grid-template-columns: auto 60%;
-            padding: 2%;
-        }
+  <script src="/_scripts/site/scroll-to-top.js"></script>
 
-        .calender-section {
-            display: grid;
-            grid-template-columns: 60% auto;
-            padding: 2%;
-        }
+  <script src="/_scripts/site/site-search.js"></script>
 
-        .accordion {
-            background-color: var(--background);
-            color: var(--text);
-            cursor: pointer;
-            padding: 18px;
-            width: 100%;
-            border: none;
-            text-align: left;
-            outline: none;
-            font-size: 15px;
-            transition: 0.4s;
-        }
+  <script src="/_scripts/site/tooltip.js"></script>
 
-        .active,
-        .accordion:hover {
-            background-color: var(--background-alt);
-        }
 
-        .panel {
-            padding: 0 18px;
-            background-color: var(--background);
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.2s ease-out;
-            color: var(--text);
-        }
+<!-- this page's layout -->
 
-        .accordion {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            position: relative;
-        }
+  <script src="/_scripts/pages/rush.js" defer></script>
 
-        .accordion-container {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 20px;
-            /* Adjust the gap between columns if needed */
-        }
-
-        .accordion-group {
-            margin-bottom: 20px !important;
-        }
-
-        .arrow {
-            transition: transform 0.3s ease;
-            /* Add a smooth transition for the arrow rotation */
-        }
-
-        .rotate {
-            transform: rotate(180deg);
-            /* Rotate the arrow when the accordion is active */
-        }
-
-        .tradition-container {
-            display: grid;
-            grid-template-columns: 60% 40%;
-
-            img {
-                padding: 5%;
-            }
-        }
-
-    </style>
 
 </head>
 
+
 <body>
-    
-
-
-
-
-
-
-
-<header class="background" style="--image: url('/images/background.webp')" data-dark="true">
+  <header class="background" style="--image: url('/images/background.webp')" data-dark="true">
   <a href="/" class="home">
-    
-      <span class="logo">
-        
-          <?xml version="1.0" standalone="no"?>
+    <span class="logo"><?xml version="1.0" standalone="no"?>
 
 <svg version="1.0" xmlns="http://www.w3.org/2000/svg" width="76.000000pt" height="53.000000pt" viewbox="0 0 587.000000 425.000000" preserveaspectratio="xMidYMid meet">
 
@@ -290,98 +181,55 @@ m-394 -170 c21 -51 17 -105 -11 -162 -28 -56 -78 -100 -123 -109 -26 -5 -30
 0 1 -14 -3 -31z"></path>
 </g>
 </svg>
-
-        
-      </span>
-    
-    
-      <span class="title" data-tooltip="Home">
-        
-          <span>Lambda Phi Epsilon at THE Ohio State University</span>
-        
-        
-      </span>
-    
+</span>
+    <span class="title" data-tooltip="Home">
+      <span>Lambda Phi Epsilon at THE Ohio State University</span>
+      
+    </span>
   </a>
 
   <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
 
   <nav>
     
-    
-      
-    
-      
-        <a href="/about-us/" data-tooltip="Learn more about our chapter and our international history">
-          About Us
-        </a>
-      
-    
-      
-        <a href="/brothers/" data-tooltip="Meet the brothers of LPhiE">
-          Brothers
-        </a>
-      
-    
-      
-        <a href="/ujis/" data-tooltip="Look at our family tree!">
-          Ujis
-        </a>
-      
-    
-      
-        <a href="/rush/" data-tooltip="Interested in joining?">
-          Rush
-        </a>
-      
-    
-      
-        <a href="/media/" data-tooltip="Check out our highlights!">
-          Media
-        </a>
-      
-    
-      
-        <a href="/store/" data-tooltip="Interested in buying some Lambda Merch?">
-          Webstore
-        </a>
-      
-    
-      
-        <a href="/contact/" data-tooltip="Contact Us">
-          Contact
-        </a>
-      
-    
+
+  
+    <a href="/about-us/" data-tooltip="Learn more about our chapter and our international history">About Us</a>
+  
+
+  
+    <a href="/brothers/" data-tooltip="Meet the brothers of LPhiE">Brothers</a>
+  
+
+  
+    <a href="/ujis/" data-tooltip="Look at our family tree!">Ujis</a>
+  
+
+  
+    <a href="/rush/" data-tooltip="Interested in joining?">Rush</a>
+  
+
+  
+    <a href="/media/" data-tooltip="Check out our highlights!">Media</a>
+  
+
+  
+    <a href="/contact/" data-tooltip="Contact Us">Contact</a>
+  
+
+  
+    <a href="/store/" data-tooltip="Interested in buying some Lambda Merch?">Webstore</a>
+  
+
+
   </nav>
 </header>
 
-    <main>
-
-        <div class="container">
-
-
-            <!--
-  modify main content of page:
-  - add section breaks
-  - attach section properties
-  - wrap each table in div to allow for scrolling
-  - filter out blank sections
--->
-
-
-
-
-
-
-
-
   
-  
-  
-
-  <section class="background" data-size="page">
-    <h1 id="welcome-to-lambda-phi-epsilon-rush">Welcome to Lambda Phi Epsilon Rush!</h1>
+  <main>
+  <div class="container">
+    <section class="background" data-size="page">
+  <h1 id="welcome-to-lambda-phi-epsilon-rush">Welcome to Lambda Phi Epsilon Rush!</h1>
 
 <p>We’re excited to meet new brothers and share what Lambda Phi Epsilon is all about! Our chapter is built on <strong>brotherhood, leadership, and service</strong>, and we welcome anyone who wants to grow with us both socially and professionally.</p>
 
@@ -400,163 +248,97 @@ m-394 -170 c21 -51 17 -105 -11 -162 -28 -56 -78 -100 -123 -109 -26 -5 -30
 <strong>Service:</strong> Giving back to the community through philanthropy and volunteering</li>
 </ul>
 
-<p>We currently have <strong>19 active members</strong> at The Ohio State University and have been on campus since 2020. Join us to make an impact!</p>
+<p>We currently have <strong>25 active members</strong> at The Ohio State University and have been on campus since 2020. Join us to make an impact!</p>
 
 <hr>
-  </section>
-
-
-            <div>
-                <h7>Frequently Asked Questions</h7>
-                <div class="accordion-container" style="padding-top: 5%;">
-                    <div class="accordion-group">
-                        <button class="accordion">What is rush?<i class="fas fa-chevron-down arrow"></i></button>
-                        <div class="panel">
-                            <p>Rush, also known as recruitment, is a structured two-week
-                                period at the beginning of fall and winter quarter when
-                                anyone interested in Lambda Phi Epsilon or Greek life in
-                                general can come to our events to meet brothers and learn
-                                more about the fraternity. Contrary to popular belief,
-                                coming out to rush does not commit you to anything at all.
-                                You do not have to attend all events to be able to join the
-                                fraternity. The only thing we expect from our rushees
-                                (prospective members) is that they have a good time at our
-                                events. Along the way, we hope that rushees will also meet
-                                the brothers and learn more about the values of the
-                                fraternity.</p>
-                        </div>
-                        <button class="accordion">What is a bid?<i class="fas fa-chevron-down arrow"></i></button>
-                        <div class="panel">
-                            <p>A bid is an invitation to enter the new member education
-                                process and continue on the path of becoming a brother. Bids
-                                are given at the end of rush to rushees who the brothers
-                                feel would be a good fit to our fraternity. You are not
-                                obligated to accept a bid if given one; rush is completely
-                                non-committal.</p>
-                        </div>
-
-                        <button class="accordion">Am I required to join if I attend rush
-                            events?<i class="fas fa-chevron-down arrow"></i></button>
-                        <div class="panel">
-                            <p>No. Rush is simply an opportunity for you to introduce
-                                yourself and meet the brothers. So have fun, enjoy yourself,
-                                and allow us to show you what our brotherhood can offer you.</p>
-                        </div>
-
-                        <button class="accordion">Do I have to pay to check out rush events?<i class="fas fa-chevron-down arrow"></i></button>
-                        <div class="panel">
-                            <p>No, all rush events are free. All costs are funded by Lambda
-                                Phi Epsilon. Rides to all events will be provided as well,
-                                if the need arises.</p>
-                        </div>
-
-                        <button class="accordion">What type of person are you looking for?<i class="fas fa-chevron-down arrow"></i></button>
-                        <div class="panel">
-                            <p>The diversity of our fraternity is due to the individual
-                                personalities that make up the house. However, our motto,
-                                “Leaders Among Men,” applies to each and every brother. We
-                                are looking for the leaders among the crowd, who will
-                                ultimately become the faces of our fraternity.</p>
-                        </div>
-                    </div>
-                    <div class="accordion-group">
-                        <button class="accordion">What are the requirements to be offered a
-                            bid?<i class="fas fa-chevron-down arrow"></i></button>
-                        <div class="panel">
-                            <p>Bid requirements vary semester to semester, but generally are
-                                composed of having a GPA ≥ 2.7, attending a minimum of 2
-                                general rush events, and attending one general information
-                                meeting (GIM).</p>
-                        </div>
-                        <button class="accordion">What is the New Member Education Process?<i class="fas fa-chevron-down arrow"></i></button>
-                        <div class="panel">
-                            <p>If, at the end of rush, you accept the opportunity to
-                                complete the New Member Education Process of Lambda Phi
-                                Epsilon, the possibilities are endless. Stressing skills
-                                such as leadership, communication, organization, and
-                                punctuality, the fraternity's education process will help
-                                you develop close bonds of brotherhood with men from all
-                                walks of life. These abilities have proven highly useful to
-                                brothers well outside the bounds of the fraternity. With an
-                                alumni network stretching from Tokyo to London, and with
-                                chapters at over 70 universities, you will meet brothers
-                                with whom you have an instant bond because of the ideals and
-                                experiences instilled during pledging. Simply put, Lambdas
-                                is an experience that can greatly enrich your time at THE
-                                Ohio State University. Don't be fooled by the stereotypes.</p>
-                        </div>
-                        <button class="accordion">Why LPhiE?<i class="fas fa-chevron-down arrow"></i></button>
-                        <div class="panel">
-                            <p>Why Lambdas? Lambda Phi Epsilon is an organization that will
-                                challenge every aspect of your college life—and for the
-                                better. You will learn how to become a leader in your
-                                school, in your community, and in the world you enter after
-                                college. Lambda life extends far beyond the reach of your
-                                school. Today, with thousands of brothers from coast to
-                                coast and throughout the world, Lambda Phi Epsilon has
-                                become a major institution and a powerful force in the
-                                Asian-American scene in the United States. Moreover, your
-                                social network on will also expand exponentially as you get
-                                to interact with countless men and women affiliated with
-                                other Greek organizations, and Lambda alumni who have become
-                                very distinguished in their industry. Being a Lambda also
-                                carries with it a strong sense of pride and a reputation of
-                                being a well-rounded individual. The road to becoming a
-                                Lambda is not easy, but the rewards (personal growth,
-                                leadership development, etc.) are well worth it. It takes a
-                                certain type of man to become a Lambda, someone who wants to
-                                become a leader among men.</p>
-                        </div>
-                        <button class="accordion">Do I have to be Asian to join?<i class="fas fa-chevron-down arrow"></i></button>
-                        <div class="panel">
-                            <p>While we are an Asian American interest fraternity, there are
-                                brothers all over the country with ethnicities other than
-                                Asian. You do not have to be Asian to come to rush events
-                                and you do not have to be Asian to join Lambda Phi Epsilon.</p>
-                        </div>
-
-                        <button class="accordion">How can LPhiE impact my future?<i class="fas fa-chevron-down arrow"></i></button>
-                        <div class="panel">
-                            <p>Lambda Phi Epsilon has an incredibly strong alumni network,
-                                both locally and on the national and international levels.
-                                The International Board of Lambda Phi Epsilon has access to
-                                many career and networking resources that provide Lambdas
-                                with competitive job placements immediately after
-                                graduation. Moreover, our annual conventions provide
-                                professional development opportunities for the Active
-                                Division. Such exclusive resources provide future
-                                generations of Lambdas to become successful in any career
-                                industry imaginable.</p>
-                        </div>
-                        
-                    </div>
-                </div>
-
-            </div>
-
-            
-
-<section>
-  
-
-  
 
 </section>
 
-            
-        </div>
 
-    </main>
-    
-
-
-<footer class="background" style="--image: url('/images/background.webp')" data-dark="true" data-size="wide">
-  <!--
     <div>
-      Extra details like contact info or address
+      <h7>Frequently Asked Questions</h7>
+      <div class="accordion-container">
+        
+        
+          <div class="accordion-group">
+          <button class="accordion">What is rush?<i class="fas fa-chevron-down arrow"></i></button>
+          <div class="panel">
+<p>Rush, also known as recruitment, is a structured two-week period at the beginning of fall and winter quarter when anyone interested in Lambda Phi Epsilon or Greek life in general can come to our events to meet brothers and learn more about the fraternity. Contrary to popular belief, coming out to rush does not commit you to anything at all. You do not have to attend all events to be able to join the fraternity. The only thing we expect from our rushees (prospective members) is that they have a good time at our events. Along the way, we hope that rushees will also meet the brothers and learn more about the values of the fraternity.</p>
+</div>
+          
+        
+          
+          <button class="accordion">What is a bid?<i class="fas fa-chevron-down arrow"></i></button>
+          <div class="panel">
+<p>A bid is an invitation to enter the new member education process and continue on the path of becoming a brother. Bids are given at the end of rush to rushees who the brothers feel would be a good fit to our fraternity. You are not obligated to accept a bid if given one; rush is completely non-committal.</p>
+</div>
+          
+        
+          
+          <button class="accordion">Am I required to join if I attend rush events?<i class="fas fa-chevron-down arrow"></i></button>
+          <div class="panel">
+<p>No. Rush is simply an opportunity for you to introduce yourself and meet the brothers. So have fun, enjoy yourself, and allow us to show you what our brotherhood can offer you.</p>
+</div>
+          
+        
+          
+          <button class="accordion">Do I have to pay to check out rush events?<i class="fas fa-chevron-down arrow"></i></button>
+          <div class="panel">
+<p>No, all rush events are free. All costs are funded by Lambda Phi Epsilon. Rides to all events will be provided as well, if the need arises.</p>
+</div>
+          
+        
+          
+          <button class="accordion">What type of person are you looking for?<i class="fas fa-chevron-down arrow"></i></button>
+          <div class="panel">
+<p>The diversity of our fraternity is due to the individual personalities that make up the house. However, our motto, “Leaders Among Men,” applies to each and every brother. We are looking for the leaders among the crowd, who will ultimately become the faces of our fraternity.</p>
+</div>
+          </div>
+        
+          <div class="accordion-group">
+          <button class="accordion">What are the requirements to be offered a bid?<i class="fas fa-chevron-down arrow"></i></button>
+          <div class="panel">
+<p>Bid requirements vary semester to semester, but generally are composed of having a GPA ≥ 2.7, attending a minimum of 2 general rush events, and attending one general information meeting (GIM).</p>
+</div>
+          
+        
+          
+          <button class="accordion">What is the New Member Education Process?<i class="fas fa-chevron-down arrow"></i></button>
+          <div class="panel">
+<p>If, at the end of rush, you accept the opportunity to complete the New Member Education Process of Lambda Phi Epsilon, the possibilities are endless. Stressing skills such as leadership, communication, organization, and punctuality, the fraternity’s education process will help you develop close bonds of brotherhood with men from all walks of life. These abilities have proven highly useful to brothers well outside the bounds of the fraternity. With an alumni network stretching from Tokyo to London, and with chapters at over 70 universities, you will meet brothers with whom you have an instant bond because of the ideals and experiences instilled during pledging. Simply put, Lambdas is an experience that can greatly enrich your time at THE Ohio State University. Don’t be fooled by the stereotypes.</p>
+</div>
+          
+        
+          
+          <button class="accordion">Why LPhiE?<i class="fas fa-chevron-down arrow"></i></button>
+          <div class="panel">
+<p>Why Lambdas? Lambda Phi Epsilon is an organization that will challenge every aspect of your college life—and for the better. You will learn how to become a leader in your school, in your community, and in the world you enter after college. Lambda life extends far beyond the reach of your school. Today, with thousands of brothers from coast to coast and throughout the world, Lambda Phi Epsilon has become a major institution and a powerful force in the Asian-American scene in the United States. Moreover, your social network on will also expand exponentially as you get to interact with countless men and women affiliated with other Greek organizations, and Lambda alumni who have become very distinguished in their industry. Being a Lambda also carries with it a strong sense of pride and a reputation of being a well-rounded individual. The road to becoming a Lambda is not easy, but the rewards (personal growth, leadership development, etc.) are well worth it. It takes a certain type of man to become a Lambda, someone who wants to become a leader among men.</p>
+</div>
+          
+        
+          
+          <button class="accordion">Do I have to be Asian to join?<i class="fas fa-chevron-down arrow"></i></button>
+          <div class="panel">
+<p>While we are an Asian American interest fraternity, there are brothers all over the country with ethnicities other than Asian. You do not have to be Asian to come to rush events and you do not have to be Asian to join Lambda Phi Epsilon.</p>
+</div>
+          
+        
+          
+          <button class="accordion">How can LPhiE impact my future?<i class="fas fa-chevron-down arrow"></i></button>
+          <div class="panel">
+<p>Lambda Phi Epsilon has an incredibly strong alumni network, both locally and on the national and international levels. The International Board of Lambda Phi Epsilon has access to many career and networking resources that provide Lambdas with competitive job placements immediately after graduation. Moreover, our annual conventions provide professional development opportunities for the Active Division. Such exclusive resources provide future generations of Lambdas to become successful in any career industry imaginable.</p>
+</div>
+          </div>
+        
+      </div>
     </div>
-  -->
 
+    <section></section>
+
+  </div>
+</main>
+
+  <footer class="background" style="--image: url('/images/background.webp')" data-dark="true" data-size="wide">
   <div>
     
       
@@ -614,29 +396,6 @@ m-394 -170 c21 -51 17 -105 -11 -162 -28 -56 -78 -100 -123 -109 -26 -5 -30
   <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
 </footer>
 
-
-
 </body>
-
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-    document.body.addEventListener("click", function (e) {
-        if (e.target.classList.contains("accordion")) {
-            const acc = e.target;
-            acc.classList.toggle("active");
-            const panel = acc.nextElementSibling;
-            if (panel.style.maxHeight) {
-                panel.style.maxHeight = null;
-            } else {
-                panel.style.maxHeight = panel.scrollHeight + "px";
-            }
-
-            const arrow = acc.querySelector(".arrow");
-            if (arrow) arrow.classList.toggle("rotate");
-        }
-    });
-});
-
-</script>
 
 </html>

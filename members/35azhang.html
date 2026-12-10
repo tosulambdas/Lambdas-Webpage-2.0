@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" data-dark="false">
-  <head>
+<head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
   <!--
   put your analytics (e.g. Google Analytics) tracking code here
@@ -95,67 +95,43 @@
   <link href="https://use.fontawesome.com/releases/v6.3.0/css/all.css" rel="stylesheet">
 </noscript>
 
-  <!-- third party styles -->
-<!-- https://stylishthemes.github.io/Syntax-Themes/pygments/ -->
+  <!-- code highlighting -->
 <link href="https://cdn.jsdelivr.net/gh/StylishThemes/Syntax-Themes/pygments/css-github/pygments-tomorrow-night-eighties.css" rel="stylesheet">
 
-<!-- primary bundled stylesheet -->
+<!-- whole site -->
 <link href="/_styles/main.css" rel="stylesheet">
 
-<!-- store page specific stylesheet -->
+<!-- this page's layout -->
 
 
-  <!-- third party scripts -->
+  <!-- tooltips -->
 <script src="https://unpkg.com/@popperjs/core@2" defer></script>
 <script src="https://unpkg.com/tippy.js@6" defer></script>
-<script src="https://unpkg.com/mark.js@8" defer></script>
 
-<!-- include all js in scripts folder -->
+<!-- whole site: everything in _scripts/site -->
 
 
-  <script src="/_scripts/base/anchors.js"></script>
+  <script src="/_scripts/site/anchors.js"></script>
 
-  <script src="/_scripts/base/dark-mode.js"></script>
+  <script src="/_scripts/site/dark-mode.js"></script>
 
-  <script src="/_scripts/base/search.js"></script>
+  <script src="/_scripts/site/scroll-to-top.js"></script>
 
-  <script src="/_scripts/components/scroll-to-top.js"></script>
+  <script src="/_scripts/site/site-search.js"></script>
 
-  <script src="/_scripts/components/tooltip.js"></script>
+  <script src="/_scripts/site/tooltip.js"></script>
 
-  <script src="/_scripts/components/traditoin-image-gallery.js"></script>
 
-  <script src="/_scripts/fetch-tags.js"></script>
-
-  <script src="/_scripts/orgchart.js"></script>
-
-  <script src="/_scripts/scroll.js"></script>
-
-  <script src="/_scripts/site-search.js"></script>
-
-  <script src="/_scripts/store/cart.js"></script>
-
-  <script src="/_scripts/uji.js"></script>
+<!-- this page's layout -->
 
 
 </head>
 
 
-  <body class="site-shell member-page-layout">
-    
-
-
-
-
-
-
-
-<header class="background" style="--image: url('/images/background.webp')" data-dark="true">
+<body class="site-shell member-page-layout">
+  <header class="background" style="--image: url('/images/background.webp')" data-dark="true">
   <a href="/" class="home">
-    
-      <span class="logo">
-        
-          <?xml version="1.0" standalone="no"?>
+    <span class="logo"><?xml version="1.0" standalone="no"?>
 
 <svg version="1.0" xmlns="http://www.w3.org/2000/svg" width="76.000000pt" height="53.000000pt" viewbox="0 0 587.000000 425.000000" preserveaspectratio="xMidYMid meet">
 
@@ -201,119 +177,77 @@ m-394 -170 c21 -51 17 -105 -11 -162 -28 -56 -78 -100 -123 -109 -26 -5 -30
 0 1 -14 -3 -31z"></path>
 </g>
 </svg>
-
-        
-      </span>
-    
-    
-      <span class="title" data-tooltip="Home">
-        
-          <span>Lambda Phi Epsilon at THE Ohio State University</span>
-        
-        
-      </span>
-    
+</span>
+    <span class="title" data-tooltip="Home">
+      <span>Lambda Phi Epsilon at THE Ohio State University</span>
+      
+    </span>
   </a>
 
   <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
 
   <nav>
     
-    
-      
-    
-      
-        <a href="/about-us/" data-tooltip="Learn more about our chapter and our international history">
-          About Us
-        </a>
-      
-    
-      
-        <a href="/brothers/" data-tooltip="Meet the brothers of LPhiE">
-          Brothers
-        </a>
-      
-    
-      
-        <a href="/ujis/" data-tooltip="Look at our family tree!">
-          Ujis
-        </a>
-      
-    
-      
-        <a href="/rush/" data-tooltip="Interested in joining?">
-          Rush
-        </a>
-      
-    
-      
-        <a href="/media/" data-tooltip="Check out our highlights!">
-          Media
-        </a>
-      
-    
-      
-        <a href="/store/" data-tooltip="Interested in buying some Lambda Merch?">
-          Webstore
-        </a>
-      
-    
-      
-        <a href="/contact/" data-tooltip="Contact Us">
-          Contact
-        </a>
-      
-    
+
+  
+    <a href="/about-us/" data-tooltip="Learn more about our chapter and our international history">About Us</a>
+  
+
+  
+    <a href="/brothers/" data-tooltip="Meet the brothers of LPhiE">Brothers</a>
+  
+
+  
+    <a href="/ujis/" data-tooltip="Look at our family tree!">Ujis</a>
+  
+
+  
+    <a href="/rush/" data-tooltip="Interested in joining?">Rush</a>
+  
+
+  
+    <a href="/media/" data-tooltip="Check out our highlights!">Media</a>
+  
+
+  
+    <a href="/contact/" data-tooltip="Contact Us">Contact</a>
+  
+
+  
+    <a href="/store/" data-tooltip="Interested in buying some Lambda Merch?">Webstore</a>
+  
+
+
   </nav>
 </header>
 
-
-    <main class="member-page-main site-main-fill">
-      <div class="member-page-content page-content-shell">
-        
-
-        <div class="float">
+  
   
 
-        <div>
-          
-
+<main class="member-page-main site-main-fill">
+  <div class="member-page-content page-content-shell">
+    <div class="float">
+      <div>
 <div class="portrait-wrapper">
-  <a class="portrait" data-style="" aria-label="Alex Zhang">
+  <a class="portrait" aria-label="Alex Zhang">
     <img src="/images/bros/35azhang.webp" class="portrait-image" alt="portrait of Alex Zhang" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-text">
-        
-          <span class="portrait-name">
-            Alex Zhang
-          </span>
-        
-
-        
-          <span class="portrait-role">
-            
-            <i class="icon fa-solid fa-graduation-cap"></i>
-            <span>#35 CHIKΛ</span>
-          </span>
-        
+    <span class="portrait-text">
+      <span class="portrait-name">Alex Zhang</span>
+      <span class="portrait-role">
+        <i class="icon fa-solid fa-graduation-cap"></i>
+        <span>#35 CHIKΛ</span>
       </span>
-    
+    </span>
   </a>
 </div>
-          
-
-<div class="social_media_container">
-    
 </div>
-        </div>
 
-        <div>
+      <div>
+        
           
             
-              
-              
-              
+            
+            
 
 
 
@@ -327,14 +261,14 @@ m-394 -170 c21 -51 17 -105 -11 -162 -28 -56 -78 -100 -123 -109 -26 -5 -30
   </div>
 
 <br>
-            
+          
+        
+          
+        
           
             
-          
             
-              
-              
-              
+            
 
 
 
@@ -348,43 +282,23 @@ m-394 -170 c21 -51 17 -105 -11 -162 -28 -56 -78 -100 -123 -109 -26 -5 -30
   </div>
 
 <br>
-            
           
-        </div>
-
-        
-</div>
-
-
-        <div class="member-page-body">
-          <h1 id="alex-zhang--alumni">Alex Zhang | alumni</h1>
-
-<h2 id="delta-class"><a href="/brothers/deltas">Delta Class</a></h2>
-
-<p>Ethinicity: Chinese</p>
-
-<p>Major: Computer Science &amp; Engineering</p>
-
-        </div>
-
-        
-
-        
-
         
       </div>
-    </main>
-
-    
-
-
-<footer class="background" style="--image: url('/images/background.webp')" data-dark="true" data-size="wide">
-  <!--
-    <div>
-      Extra details like contact info or address
     </div>
-  -->
 
+    <div class="member-page-body">
+      <h1 id="35azhang">Alex Zhang | alumni</h1>
+      <h2 id="class"><a href="/brothers/deltas/">Delta Class</a></h2>
+      <p>Ethnicity: Chinese</p>
+      <p>Major: Computer Science &amp; Engineering</p>
+      
+
+    </div>
+  </div>
+</main>
+
+  <footer class="background" style="--image: url('/images/background.webp')" data-dark="true" data-size="wide">
   <div>
     
       
@@ -442,5 +356,6 @@ m-394 -170 c21 -51 17 -105 -11 -162 -28 -56 -78 -100 -123 -109 -26 -5 -30
   <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
 </footer>
 
-  </body>
+</body>
+
 </html>
