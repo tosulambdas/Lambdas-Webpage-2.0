@@ -6,7 +6,7 @@ mn:
 image: images/bros/50bphandone.webp
 group: zeta
 role: undergrad
-description: GODZILLΛ
+description: GOD.ZILLΛ
 ethnicity: Laos
 major:
 - Health Sciences
